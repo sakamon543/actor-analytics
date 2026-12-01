@@ -1040,6 +1040,11 @@
           "scheduled_at": "2026-12-02T19:52:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T14:42:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -1216,6 +1221,11 @@
         {
           "scheduled_at": "2026-12-03T14:42:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T14:42:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -1651,6 +1661,11 @@
           "scheduled_at": "2026-12-03T21:47:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T11:08:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -1885,6 +1900,11 @@
         {
           "scheduled_at": "2026-12-02T21:47:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T21:47:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -4601,6 +4621,11 @@
           "scheduled_at": "2026-12-04T11:08:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T14:42:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -4955,6 +4980,11 @@
           "scheduled_at": "2026-12-03T11:08:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T19:52:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -4982,6 +5012,11 @@
           "scheduled_at": "2026-12-03T19:52:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T11:08:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5003,6 +5038,11 @@
         {
           "scheduled_at": "2026-12-02T14:42:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5057,6 +5097,11 @@
           "scheduled_at": "2026-11-25T19:52:00+09:00",
           "registered_at": "2026-11-19",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T21:47:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5078,6 +5123,11 @@
         {
           "scheduled_at": "2026-12-02T16:33:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T16:33:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5162,6 +5212,30 @@
         {
           "scheduled_at": "2026-12-04T19:52:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e292f82d73": {
+      "text": "男が別れた後に吹っ切れて見えるのは、平静を装ってるだけなんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-07T16:33:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0552d44ebd": {
+      "text": "今でこそ私の彼は毎日｢一緒に寝よ｣って言ってくるんだけどね、",
+      "structure_label": "落差ストーリー型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-07T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]

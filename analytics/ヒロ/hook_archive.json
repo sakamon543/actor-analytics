@@ -542,6 +542,11 @@
           "scheduled_at": "2026-11-29T19:52:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T16:33:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -3867,6 +3872,11 @@
           "registered_at": "2026-10-12",
           "views": 6576,
           "posted_at": "2026-11-01T05:49:35.775+00:00"
+        },
+        {
+          "scheduled_at": "2026-12-04T19:52:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5373,6 +5383,11 @@
           "scheduled_at": "2026-11-29T16:33:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-02T14:42:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5390,6 +5405,11 @@
           "scheduled_at": "2026-11-29T21:47:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-02T16:33:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5401,6 +5421,11 @@
         {
           "scheduled_at": "2026-11-26T21:47:00+09:00",
           "registered_at": "2026-11-25",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-02T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5418,6 +5443,11 @@
         {
           "scheduled_at": "2026-11-30T11:08:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-02T21:47:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5437,6 +5467,11 @@
           "scheduled_at": "2026-12-01T16:33:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T11:08:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5453,6 +5488,11 @@
         {
           "scheduled_at": "2026-11-30T19:52:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T14:42:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5483,6 +5523,11 @@
           "scheduled_at": "2026-12-01T11:08:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T21:47:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5500,6 +5545,11 @@
           "scheduled_at": "2026-12-01T14:42:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T11:08:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5512,6 +5562,11 @@
           "scheduled_at": "2026-11-28T19:52:00+09:00",
           "registered_at": "2026-11-25",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T14:42:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5523,6 +5578,18 @@
         {
           "scheduled_at": "2026-11-30T21:47:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0da985e08f": {
+      "text": "回避型の男が別れたあと、元カノに対して内心こう思ってます。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-03T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]

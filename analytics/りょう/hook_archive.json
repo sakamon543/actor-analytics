@@ -442,6 +442,11 @@
           "scheduled_at": "2026-12-02T21:47:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T16:33:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -670,6 +675,11 @@
         {
           "scheduled_at": "2026-12-01T19:52:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T14:42:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -989,6 +999,11 @@
         {
           "scheduled_at": "2026-12-03T14:42:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T21:47:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -1449,6 +1464,11 @@
           "scheduled_at": "2026-10-05T19:52:00+09:00",
           "registered_at": "2026-10-03",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T11:08:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -1535,6 +1555,11 @@
         {
           "scheduled_at": "2026-10-06T14:42:00+09:00",
           "registered_at": "2026-10-03",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T14:42:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -1683,6 +1708,11 @@
         {
           "scheduled_at": "2026-10-05T14:42:00+09:00",
           "registered_at": "2026-10-03",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -2120,6 +2150,11 @@
         {
           "scheduled_at": "2026-12-01T21:47:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -2630,6 +2665,11 @@
         {
           "scheduled_at": "2026-09-03T11:08:00+09:00",
           "registered_at": "2026-08-31",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T16:33:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -3826,6 +3866,11 @@
           "scheduled_at": "2026-11-28T16:33:00+09:00",
           "registered_at": "2026-11-25",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T21:47:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -4701,6 +4746,42 @@
         {
           "scheduled_at": "2026-12-03T19:52:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3000376179": {
+      "text": "「いい子だった」で切られる子が一番多い。嫌なところがないのと、最後まで残るのは別。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T11:08:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8b26924ccb": {
+      "text": "マチアプ3年で100人以上会って、そのほとんどを俺から切ってきました。正直、最低だと思います。ただ切った側だから分かることがあって、消される子には共通点があるんだよね。",
+      "structure_label": "経験者暴露型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T14:42:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_63c1412770": {
+      "text": "男の急な返信の遅さは、嫌いになったサインじゃない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]

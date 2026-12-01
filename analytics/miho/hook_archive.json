@@ -423,6 +423,11 @@
           "scheduled_at": "2026-12-03T19:52:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T19:52:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -3321,6 +3326,11 @@
           "scheduled_at": "2026-12-04T19:52:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T19:52:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -3841,6 +3851,11 @@
           "scheduled_at": "2026-11-30T19:52:00+09:00",
           "registered_at": "2026-11-25",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T19:52:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -3975,6 +3990,11 @@
         {
           "scheduled_at": "2026-11-13T21:47:00+09:00",
           "registered_at": "2026-11-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T11:08:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5352,6 +5372,11 @@
           "scheduled_at": "2026-12-05T11:08:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T14:42:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5453,6 +5478,11 @@
           "scheduled_at": "2026-12-04T14:42:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T21:47:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5487,6 +5517,11 @@
           "scheduled_at": "2026-12-03T14:42:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T14:42:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -5498,6 +5533,11 @@
         {
           "scheduled_at": "2026-12-02T16:33:00+09:00",
           "registered_at": "2026-11-25",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T11:08:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5515,6 +5555,11 @@
         {
           "scheduled_at": "2026-12-05T19:52:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T16:33:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5539,6 +5584,42 @@
         {
           "scheduled_at": "2026-12-05T16:33:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        }
+      ]
+    },
+    "fookid_73db909311": {
+      "text": "既読無視が続いてて終わったと思ってる人、まだ諦めなくていいです。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T16:33:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3a5775c90f": {
+      "text": "回避型の彼が自己防衛で別れを選んだなら、後悔は振った瞬間から始まってます。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-07T21:47:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3a0cbb3011": {
+      "text": "復縁して分かったんだけど、「冷却期間は必要」は嘘です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-08T14:42:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]

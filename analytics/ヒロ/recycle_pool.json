@@ -483,13 +483,13 @@
       "status": "used",
       "used_count": 1,
       "last_used_at": "2026-11-25T09:05:19.785771+09:00",
-      "sales_followed": false
+      "sales_followed": true
     },
     "rcyc_6c5a86fa9c": {
       "recycle_id": "rcyc_6c5a86fa9c",
       "text": "追いかけるのをやめた女が、結局一番強いです。マジで。",
       "thread": [],
-      "first_seen_views": 2473,
+      "first_seen_views": 2496,
       "first_seen_at": "2026-11-26T02:10:49.412+00:00",
       "status": "used",
       "used_count": 1,
@@ -497,5 +497,5 @@
       "sales_followed": true
     }
   },
-  "updated_at": "2026-11-28T09:06:22.254643+09:00"
+  "updated_at": "2026-12-01T09:00:09.499909+09:00"
 }

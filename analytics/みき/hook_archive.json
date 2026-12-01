@@ -234,6 +234,11 @@
           "scheduled_at": "2026-11-30T14:42:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-02T21:47:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -327,6 +332,11 @@
           "scheduled_at": "2026-11-29T19:52:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-02T16:33:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
         }
       ]
     },
@@ -394,6 +404,11 @@
         {
           "scheduled_at": "2026-11-30T19:52:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T11:08:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -472,6 +487,11 @@
         {
           "scheduled_at": "2026-11-29T21:47:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-02T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -554,6 +574,11 @@
         {
           "scheduled_at": "2026-12-01T14:42:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T14:42:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -880,6 +905,11 @@
         {
           "scheduled_at": "2026-11-29T14:42:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-02T14:42:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
@@ -5110,6 +5140,78 @@
         {
           "scheduled_at": "2026-12-01T19:52:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        }
+      ]
+    },
+    "fookid_34103970d3": {
+      "text": "職場の飲み会で彼の隣をキープして話し続けるのは、頑張るほど逆効果です。二時間話し続けた翌日、彼はあきらかによそよそしくなりました。理由は、",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-03T19:52:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_75a53abf28": {
+      "text": "年下の後輩が年上に求めてるのは、若さじゃなくて安心感です。一緒にいて肩の力が抜ける、それだけで十分に強い。若く見せる努力は、いちばんの武器を自分で消す行為です😌",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-03T21:47:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7caaaf3ec1": {
+      "text": "恋愛は動いた方が勝ち、って思ってませんか。年下の後輩相手だと、動く番を彼に残した方がうまくいくんですよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-04T11:08:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4536b8f108": {
+      "text": "後輩の「先輩すごいですね」は、尊敬で言ってるだけのセリフじゃありません。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-04T14:42:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_740d6265c3": {
+      "text": "バレたらどうしようで動けないなら、職場恋愛を隠して付き合ってる人が83.7%っていう数字だけ見てください。ほとんどの人が周りに知られずに付き合ってます。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-04T16:33:00+09:00",
+          "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5e79c97a92": {
+      "text": "年下の男は、手が届かないと思った相手に自分から踏み込めません。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-01",
+      "history": [
+        {
+          "scheduled_at": "2026-12-04T19:52:00+09:00",
+          "registered_at": "2026-12-01",
           "views": null
         }
       ]
