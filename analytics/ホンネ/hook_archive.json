@@ -205,6 +205,11 @@
           "scheduled_at": "2026-11-26T14:42:00+09:00",
           "registered_at": "2026-11-23",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T21:47:00+09:00",
+          "registered_at": "2026-12-02",
+          "views": null
         }
       ]
     },
@@ -487,6 +492,11 @@
         {
           "scheduled_at": "2026-12-01T11:08:00+09:00",
           "registered_at": "2026-11-29",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T21:47:00+09:00",
+          "registered_at": "2026-12-02",
           "views": null
         }
       ]
@@ -1027,6 +1037,11 @@
           "scheduled_at": "2026-11-30T14:42:00+09:00",
           "registered_at": "2026-11-29",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T14:42:00+09:00",
+          "registered_at": "2026-12-02",
+          "views": null
         }
       ]
     },
@@ -1316,6 +1331,11 @@
         {
           "scheduled_at": "2026-11-30T19:52:00+09:00",
           "registered_at": "2026-11-29",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T14:42:00+09:00",
+          "registered_at": "2026-12-02",
           "views": null
         }
       ]
@@ -1993,6 +2013,11 @@
           "scheduled_at": "2026-12-01T19:52:00+09:00",
           "registered_at": "2026-11-29",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T19:52:00+09:00",
+          "registered_at": "2026-12-02",
+          "views": null
         }
       ]
     },
@@ -2289,6 +2314,11 @@
         {
           "scheduled_at": "2026-11-30T21:47:00+09:00",
           "registered_at": "2026-11-29",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T11:08:00+09:00",
+          "registered_at": "2026-12-02",
           "views": null
         }
       ]
@@ -2699,6 +2729,11 @@
         {
           "scheduled_at": "2026-11-27T19:52:00+09:00",
           "registered_at": "2026-11-26",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T19:52:00+09:00",
+          "registered_at": "2026-12-02",
           "views": null
         }
       ]
@@ -3894,6 +3929,11 @@
         {
           "scheduled_at": "2026-11-30T16:33:00+09:00",
           "registered_at": "2026-11-29",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-03T16:33:00+09:00",
+          "registered_at": "2026-12-02",
           "views": null
         }
       ]
@@ -6057,6 +6097,11 @@
           "scheduled_at": "2026-09-02T21:47:00+09:00",
           "registered_at": "2026-08-31",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T19:52:00+09:00",
+          "registered_at": "2026-12-02",
+          "views": null
         }
       ]
     },
@@ -7477,6 +7522,42 @@
         {
           "scheduled_at": "2026-12-02T19:52:00+09:00",
           "registered_at": "2026-11-29",
+          "views": null
+        }
+      ]
+    },
+    "fookid_36c9a95d5a": {
+      "text": "男の業務連絡みたいな短い返信は、年上女性に脈なしサインじゃない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-02",
+      "history": [
+        {
+          "scheduled_at": "2026-12-05T11:08:00+09:00",
+          "registered_at": "2026-12-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_00e4ec495a": {
+      "text": "彼に「最近ちょっと素っ気ないね」って言わせる構造、男目線で言うとシンプルなんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-02",
+      "history": [
+        {
+          "scheduled_at": "2026-12-05T14:42:00+09:00",
+          "registered_at": "2026-12-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_bb4959af48": {
+      "text": "男の本音を言うと、追われてる間はその人を意識しない。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-02",
+      "history": [
+        {
+          "scheduled_at": "2026-12-05T16:33:00+09:00",
+          "registered_at": "2026-12-02",
           "views": null
         }
       ]
