@@ -1185,6 +1185,11 @@
           "scheduled_at": "2026-12-02T19:52:00+09:00",
           "registered_at": "2026-11-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T19:52:00+09:00",
+          "registered_at": "2026-12-03",
+          "views": null
         }
       ]
     },
@@ -2366,6 +2371,11 @@
           "scheduled_at": "2026-12-02T21:47:00+09:00",
           "registered_at": "2026-11-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T11:08:00+09:00",
+          "registered_at": "2026-12-03",
+          "views": null
         }
       ]
     },
@@ -3007,6 +3017,11 @@
         {
           "scheduled_at": "2026-12-02T11:08:00+09:00",
           "registered_at": "2026-11-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T21:47:00+09:00",
+          "registered_at": "2026-12-03",
           "views": null
         }
       ]
@@ -5288,6 +5303,11 @@
           "scheduled_at": "2026-11-29T21:47:00+09:00",
           "registered_at": "2026-11-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T16:33:00+09:00",
+          "registered_at": "2026-12-03",
+          "views": null
         }
       ]
     },
@@ -6060,6 +6080,11 @@
           "scheduled_at": "2026-12-01T19:52:00+09:00",
           "registered_at": "2026-11-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T11:08:00+09:00",
+          "registered_at": "2026-12-03",
+          "views": null
         }
       ]
     },
@@ -6227,6 +6252,11 @@
         {
           "scheduled_at": "2026-12-01T21:47:00+09:00",
           "registered_at": "2026-11-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-04T19:52:00+09:00",
+          "registered_at": "2026-12-03",
           "views": null
         }
       ]
@@ -7276,6 +7306,11 @@
           "scheduled_at": "2026-11-30T19:52:00+09:00",
           "registered_at": "2026-11-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T14:42:00+09:00",
+          "registered_at": "2026-12-03",
+          "views": null
         }
       ]
     },
@@ -8195,6 +8230,54 @@
         {
           "scheduled_at": "2026-12-03T16:33:00+09:00",
           "registered_at": "2026-11-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ef8d4429be": {
+      "text": "男は自信を失うと「彼女に甘える」より「別れる」を選んでしまいます。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-03",
+      "history": [
+        {
+          "scheduled_at": "2026-12-04T16:33:00+09:00",
+          "registered_at": "2026-12-03",
+          "views": null
+        }
+      ]
+    },
+    "fookid_25ee403e7c": {
+      "text": "「男は本当に好きなら手放さない」はウソ",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-03",
+      "history": [
+        {
+          "scheduled_at": "2026-12-05T14:42:00+09:00",
+          "registered_at": "2026-12-03",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c5a896999e": {
+      "text": "「好かれる女」と「沼らせる女」は、全くの別モノなのよ。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-03",
+      "history": [
+        {
+          "scheduled_at": "2026-12-05T21:47:00+09:00",
+          "registered_at": "2026-12-03",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ebb924a6fc": {
+      "text": "男が未練ゼロになったときって、はっきりわかるのよ。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-03",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T19:52:00+09:00",
+          "registered_at": "2026-12-03",
           "views": null
         }
       ]
