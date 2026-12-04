@@ -547,6 +547,11 @@
           "scheduled_at": "2026-12-04T16:33:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T16:33:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -3877,6 +3882,11 @@
           "scheduled_at": "2026-12-04T19:52:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -5506,6 +5516,11 @@
           "scheduled_at": "2026-11-28T11:08:00+09:00",
           "registered_at": "2026-11-25",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -5590,6 +5605,114 @@
         {
           "scheduled_at": "2026-12-03T19:52:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b4a40dba99": {
+      "text": "追われるほど逃げたくなる一方で、安心して考えられる時間をくれた相手はずっと頭に残ってた。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-05T16:33:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_023dd85323": {
+      "text": "男に『この人は安全だ』と『でも甘えすぎたら失う』を同時に感じさせてるってことなんですよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-05T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b4eec7276e": {
+      "text": "男が未読無視するのは、気持ちが冷めたからじゃなく関わるのが怖くなったからということが多い。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-05T21:47:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8ed9cdd10c": {
+      "text": "普通の男は放置すれば勝手に殻から出てくるけど、",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T11:08:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_54f7d805a3": {
+      "text": "回避型って別れる時、本音を隠すために冷たい態度になる。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1c39b98666": {
+      "text": "男って別れ際に「それだけ好きだった」って伝わった元カノほど、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_07874ef035": {
+      "text": "男は沈黙中こそ元カノを思い出している。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T21:47:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7dfd383f26": {
+      "text": "僕が別れようと思ったのは彼女が嫌いになったわけじゃなくて『自分が彼女を幸せにできるかどうか",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-07T11:08:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_266b7a8845": {
+      "text": "男って別れたあと新しい女性と出会うほど『元カノの愛情の大きさ』に気づくことがあります。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-07T14:42:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]

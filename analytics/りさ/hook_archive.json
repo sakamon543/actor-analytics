@@ -397,6 +397,11 @@
           "scheduled_at": "2026-12-02T14:42:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -717,6 +722,11 @@
           "scheduled_at": "2026-11-24T19:52:00+09:00",
           "registered_at": "2026-11-22",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -881,6 +891,11 @@
           "scheduled_at": "2026-11-23T19:52:00+09:00",
           "registered_at": "2026-11-22",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T11:08:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -966,6 +981,11 @@
         {
           "scheduled_at": "2026-11-21T19:52:00+09:00",
           "registered_at": "2026-11-19",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T19:52:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -1058,7 +1078,8 @@
         {
           "scheduled_at": "2026-10-10T11:08:00+09:00",
           "registered_at": "2026-10-08",
-          "views": null
+          "views": 1913,
+          "posted_at": "2026-12-02T12:53:53.688+00:00"
         },
         {
           "scheduled_at": "2026-10-30T19:52:00+09:00",
@@ -1458,6 +1479,11 @@
           "scheduled_at": "2026-11-24T14:42:00+09:00",
           "registered_at": "2026-11-22",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T21:47:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -1822,6 +1848,16 @@
         {
           "scheduled_at": "2026-11-25T11:08:00+09:00",
           "registered_at": "2026-11-22",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T16:33:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -2188,6 +2224,11 @@
         {
           "scheduled_at": "2026-12-03T21:47:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T11:08:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -3022,6 +3063,11 @@
         {
           "scheduled_at": "2026-12-02T19:52:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T16:33:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -4234,6 +4280,42 @@
         {
           "scheduled_at": "2026-12-04T19:52:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ea0b2a5ee6": {
+      "text": "年上は余裕を捨てたもん勝ち←これマジだった",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8ab0b42c17": {
+      "text": "年下男子が距離を置くとき「重かった」より圧倒的に多いのが『俺じゃ釣り合わないと思った』です",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T21:47:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1fb796852d": {
+      "text": "年下男子って自分から距離を置いた相手でも『今あの人どうしてるんだろう』ってずっと気にしてます",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-07T19:52:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]

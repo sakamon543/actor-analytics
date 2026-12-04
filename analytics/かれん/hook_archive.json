@@ -1045,6 +1045,11 @@
           "scheduled_at": "2026-12-05T14:42:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T21:47:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -1226,6 +1231,11 @@
         {
           "scheduled_at": "2026-12-06T14:42:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T21:47:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -1666,6 +1676,11 @@
           "scheduled_at": "2026-12-07T11:08:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -1905,6 +1920,11 @@
         {
           "scheduled_at": "2026-12-05T21:47:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T16:33:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -3473,6 +3493,11 @@
           "scheduled_at": "2026-10-28T19:52:00+09:00",
           "registered_at": "2026-10-20",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -5028,7 +5053,8 @@
         {
           "scheduled_at": "2026-11-24T11:08:00+09:00",
           "registered_at": "2026-11-19",
-          "views": null
+          "views": 13,
+          "posted_at": "2026-12-02T05:46:33.795+00:00"
         },
         {
           "scheduled_at": "2026-11-30T14:42:00+09:00",
@@ -5084,6 +5110,11 @@
         {
           "scheduled_at": "2026-12-04T14:42:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -5236,6 +5267,78 @@
         {
           "scheduled_at": "2026-12-07T19:52:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_657d5c15d4": {
+      "text": "別れたあと、彼が全然平気そうに見える。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-08T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_05b071925b": {
+      "text": "男が誕生日に連絡してこないのは、忘れてるからじゃないです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-08T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_70d9c9f8fa": {
+      "text": "復縁の確率がほぼゼロの絶望的な状況って、実はそんなに存在しないんですよ。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T11:08:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_075f168c06": {
+      "text": "男って意外と短絡的なんで、0か1かで考えがちです。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3315b8a68b": {
+      "text": "今は動くべきなのか、それとも待つべきなのか。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T11:08:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_67a1ae81e3": {
+      "text": "復縁は「元彼に許してもらうこと」じゃないです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T16:33:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]

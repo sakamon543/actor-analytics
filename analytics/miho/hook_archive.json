@@ -428,6 +428,11 @@
           "scheduled_at": "2026-12-06T19:52:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -1575,6 +1580,11 @@
           "scheduled_at": "2026-12-04T21:47:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T21:47:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -2525,6 +2535,11 @@
         {
           "scheduled_at": "2026-11-16T21:47:00+09:00",
           "registered_at": "2026-11-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T11:08:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -3640,6 +3655,11 @@
           "scheduled_at": "2026-12-03T21:47:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T11:08:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -3855,6 +3875,11 @@
         {
           "scheduled_at": "2026-12-07T19:52:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T16:33:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -5377,6 +5402,11 @@
           "scheduled_at": "2026-12-07T14:42:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -5609,6 +5639,11 @@
           "scheduled_at": "2026-12-07T21:47:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -5620,6 +5655,66 @@
         {
           "scheduled_at": "2026-12-08T14:42:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7bd160853e": {
+      "text": "復縁が上手くいく女性って「追う側」から「追われる側」に回れる女性なんだけど、",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a0e68abd14": {
+      "text": "元彼の気持ちが分からないまま必死に追いLINEしたり、",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1babd40fd9": {
+      "text": "最近「男は元カノが好き」みたいなポストよく見るんだけど、",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T21:47:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c7520d5528": {
+      "text": "半年しか付き合ってなかった私でも、復縁婚した彼とは今年で4年目。",
+      "structure_label": "落差ストーリー型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T16:33:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3256fb822c": {
+      "text": "男は「好きだった相手」と簡単に友達みたいな関係には戻れないんです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]

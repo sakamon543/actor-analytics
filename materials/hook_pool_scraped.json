@@ -14245,7 +14245,16 @@
       "likes": 17,
       "source": "https://x.com/u_ne_c/status/2110568343484920259",
       "source_handle": "u_ne_c",
-      "collected_at": "2026-10-20"
+      "collected_at": "2026-10-20",
+      "used_by": {
+        "あや": "2026-12-04"
+      },
+      "results": {
+        "あや": {
+          "views": 3,
+          "at": "2026-12-04"
+        }
+      }
     },
     {
       "pool_id": "hp_3a137605b5",
@@ -20127,8 +20136,8 @@
       },
       "results": {
         "かれん": {
-          "views": 20,
-          "at": "2026-12-02"
+          "views": 21,
+          "at": "2026-12-04"
         }
       }
     },
@@ -20774,7 +20783,12 @@
       "used_by": {
         "かれん": "2026-12-01"
       },
-      "results": {}
+      "results": {
+        "かれん": {
+          "views": 13,
+          "at": "2026-12-04"
+        }
+      }
     },
     {
       "pool_id": "hp_abaad2edc5",
@@ -20854,7 +20868,10 @@
       "likes": 27,
       "source": "https://x.com/okoteruyo1/status/2105660486767558833",
       "source_handle": "okoteruyo1",
-      "collected_at": "2026-10-05"
+      "collected_at": "2026-10-05",
+      "used_by": {
+        "かれん": "2026-12-04"
+      }
     },
     {
       "pool_id": "hp_9c06e1bc86",
@@ -20903,7 +20920,10 @@
       "likes": 34,
       "source": "https://x.com/okoteruyo1/status/2092193796243218438",
       "source_handle": "okoteruyo1",
-      "collected_at": "2026-09-08"
+      "collected_at": "2026-09-08",
+      "used_by": {
+        "かれん": "2026-12-04"
+      }
     },
     {
       "pool_id": "hp_f1dae629ba",
@@ -20981,7 +21001,10 @@
       "likes": 25,
       "source": "https://x.com/okoteruyo1/status/2098752750867874239",
       "source_handle": "okoteruyo1",
-      "collected_at": "2026-09-15"
+      "collected_at": "2026-09-15",
+      "used_by": {
+        "かれん": "2026-12-04"
+      }
     },
     {
       "pool_id": "hp_408f0174a2",
@@ -21159,7 +21182,10 @@
       "likes": 22,
       "source": "https://x.com/okoteruyo1/status/2100531245344301121",
       "source_handle": "okoteruyo1",
-      "collected_at": "2026-09-21"
+      "collected_at": "2026-09-21",
+      "used_by": {
+        "かれん": "2026-12-04"
+      }
     },
     {
       "pool_id": "hp_ccdd4c010d",
@@ -21212,7 +21238,10 @@
       "likes": 17,
       "source": "https://x.com/okoteruyo1/status/2100875842561978718",
       "source_handle": "okoteruyo1",
-      "collected_at": "2026-09-21"
+      "collected_at": "2026-09-21",
+      "used_by": {
+        "かれん": "2026-12-04"
+      }
     },
     {
       "pool_id": "hp_a1c22fa031",
@@ -21257,7 +21286,10 @@
       "likes": 12,
       "source": "https://x.com/okoteruyo1/status/2101646747613487457",
       "source_handle": "okoteruyo1",
-      "collected_at": "2026-09-25"
+      "collected_at": "2026-09-25",
+      "used_by": {
+        "かれん": "2026-12-04"
+      }
     },
     {
       "pool_id": "hp_e6ac56a089",
@@ -24541,7 +24573,11 @@
       "likes": 3,
       "source": "https://x.com/8_ludr7/status/2077562487470493933",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-09-06"
+      "collected_at": "2026-09-06",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_94db7e2728",
@@ -24559,7 +24595,11 @@
       "likes": 14,
       "source": "https://x.com/8_ludr7/status/2092241584205279397",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-09-06"
+      "collected_at": "2026-09-06",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_72081ca250",
@@ -24651,7 +24691,11 @@
       "likes": 27,
       "source": "https://x.com/8_ludr7/status/2081308039794319432",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-08-19"
+      "collected_at": "2026-08-19",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_6a1d2565c1",
@@ -24687,7 +24731,11 @@
       "likes": 6,
       "source": "https://x.com/hiro_kaihigata/status/2075913281328341256",
       "source_handle": "hiro_kaihigata",
-      "collected_at": "2026-07-31"
+      "collected_at": "2026-07-31",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_e744a468d7",
@@ -24978,7 +25026,11 @@
       "likes": 25,
       "source": "https://x.com/8_ludr7/status/2059029994433552556",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-08-19"
+      "collected_at": "2026-08-19",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_e9d976c0e9",
@@ -25131,7 +25183,11 @@
       "likes": 38,
       "source": "https://x.com/8_ludr7/status/2107097725141426302",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-10-08"
+      "collected_at": "2026-10-08",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_65a709ff1b",
@@ -25230,7 +25286,11 @@
       "likes": 19,
       "source": "https://x.com/8_ludr7/status/2061786357949985270",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-08-19"
+      "collected_at": "2026-08-19",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_ca22d83e1b",
@@ -25384,7 +25444,11 @@
       "likes": 24,
       "source": "https://x.com/8_ludr7/status/2083007460252733702",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-08-19"
+      "collected_at": "2026-08-19",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_1af9901659",
@@ -25479,7 +25543,11 @@
       "likes": 33,
       "source": "https://x.com/8_ludr7/status/2096944070052417703",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-09-11"
+      "collected_at": "2026-09-11",
+      "used_by": {
+        "ヒロ": "2026-12-04"
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_1c26f2e393",
@@ -30758,5 +30826,5 @@
       "collected_at": "2026-09-14"
     }
   ],
-  "updated_at": "2026-12-03T09:07:38.118707+09:00"
+  "updated_at": "2026-12-04T10:03:24.217481+09:00"
 }

@@ -889,6 +889,11 @@
           "scheduled_at": "2026-12-02T19:52:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -1174,6 +1179,11 @@
         {
           "scheduled_at": "2026-12-03T14:42:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T14:42:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -3102,6 +3112,11 @@
           "scheduled_at": "2026-10-18T19:52:00+09:00",
           "registered_at": "2026-10-17",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -4850,6 +4865,11 @@
           "scheduled_at": "2026-12-03T11:08:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T16:33:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -5067,6 +5087,11 @@
           "scheduled_at": "2026-12-04T19:52:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T14:42:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -5083,6 +5108,11 @@
         {
           "scheduled_at": "2026-11-30T11:08:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-05T21:47:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -5178,6 +5208,11 @@
         {
           "scheduled_at": "2026-11-28T19:52:00+09:00",
           "registered_at": "2026-11-25",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-07T19:52:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
@@ -5398,6 +5433,11 @@
           "scheduled_at": "2026-12-03T21:47:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-06T19:52:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
         }
       ]
     },
@@ -5421,6 +5461,54 @@
         {
           "scheduled_at": "2026-12-04T16:33:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c714e363c0": {
+      "text": "『追いすぎて嫌われたんだ…』って思ってる人、ちょっと待ってほしい。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T11:08:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b7dcc223d5": {
+      "text": "男にとって『重いけど一途に尽くしてくれた元カノ』はガチで特別だし忘れられないんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-06T21:47:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6024a563c1": {
+      "text": "男性が距離を取るのって、好意があって避けるよりも、負い目を感じてのことの方が多かったりする。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-07T11:08:00+09:00",
+          "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6c5ab620a9": {
+      "text": "一度振られても、回避型の男が戻るかどうかは『本音を理解してもらえたか』だけで決まったりする。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-04",
+      "history": [
+        {
+          "scheduled_at": "2026-12-07T16:33:00+09:00",
+          "registered_at": "2026-12-04",
           "views": null
         }
       ]
