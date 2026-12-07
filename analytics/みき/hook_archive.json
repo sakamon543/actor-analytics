@@ -2087,6 +2087,11 @@
           "scheduled_at": "2026-12-07T11:08:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T16:33:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -2244,6 +2249,11 @@
           "scheduled_at": "2026-12-06T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -2327,6 +2337,11 @@
         {
           "scheduled_at": "2026-11-28T11:08:00+09:00",
           "registered_at": "2026-11-25",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T11:08:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -2468,6 +2483,11 @@
         {
           "scheduled_at": "2026-12-06T11:08:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T11:08:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -2625,6 +2645,11 @@
         {
           "scheduled_at": "2026-11-25T14:42:00+09:00",
           "registered_at": "2026-11-22",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T14:42:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -2971,6 +2996,11 @@
           "scheduled_at": "2026-11-18T14:42:00+09:00",
           "registered_at": "2026-11-16",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -3064,6 +3094,11 @@
         {
           "scheduled_at": "2026-09-01T16:33:00+09:00",
           "registered_at": "2026-08-31",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T21:47:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -5307,6 +5342,66 @@
         {
           "scheduled_at": "2026-12-07T19:52:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_812fa5e0fd": {
+      "text": "後輩からの「彼氏いないんですか？」は雑談じゃなくて、最後の確認です。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_20ac4b89c1": {
+      "text": "年下の後輩が動かないのは、あなたに興味がないからじゃないです。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0d2261a2ac": {
+      "text": "年下男性が年上に求めてるのは、若く見える見た目じゃなくて、一緒にいて肩の力が抜ける時間です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5662a18782": {
+      "text": "職場の飲み会で彼の隣を確保して話し続けるのは、いちばん損する動き方です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T16:33:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_58c6c97bb6": {
+      "text": "年下の後輩は年上を女として見てないんじゃなくて、手の届かない人だと思って動けなくなってるだけです。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]

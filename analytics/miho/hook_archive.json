@@ -433,6 +433,11 @@
           "scheduled_at": "2026-12-10T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T16:33:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -1584,6 +1589,11 @@
         {
           "scheduled_at": "2026-12-09T21:47:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T21:47:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -2930,6 +2940,11 @@
           "scheduled_at": "2026-12-02T14:42:00+09:00",
           "registered_at": "2026-11-25",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-14T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -3881,6 +3896,11 @@
           "scheduled_at": "2026-12-09T16:33:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -4020,6 +4040,11 @@
         {
           "scheduled_at": "2026-12-08T11:08:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T14:42:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -5407,6 +5432,11 @@
           "scheduled_at": "2026-12-09T14:42:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5668,6 +5698,11 @@
           "scheduled_at": "2026-12-09T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5692,6 +5727,11 @@
           "scheduled_at": "2026-12-10T21:47:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5704,6 +5744,11 @@
           "scheduled_at": "2026-12-11T16:33:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-14T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5715,6 +5760,42 @@
         {
           "scheduled_at": "2026-12-11T19:52:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_604f0ef383": {
+      "text": "元彼の気持ちが分からなくて必死に追いLINEしたり、",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8f686914df": {
+      "text": "復縁までにかかる期間は、待った月数では決まりません。動き方で決まります。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2a20d54944": {
+      "text": "復縁できる人とできない人の差は、見た目でも運でもなくて「自分の不安をコントロールできたか」だけなんです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T16:33:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]

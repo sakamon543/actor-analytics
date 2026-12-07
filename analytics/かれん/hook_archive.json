@@ -1050,6 +1050,11 @@
           "scheduled_at": "2026-12-08T21:47:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -1236,6 +1241,11 @@
         {
           "scheduled_at": "2026-12-09T21:47:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -1681,6 +1691,11 @@
           "scheduled_at": "2026-12-10T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -1765,7 +1780,8 @@
         {
           "scheduled_at": "2026-08-11T11:08:00+09:00",
           "registered_at": "2026-08-08",
-          "views": null
+          "views": 18,
+          "posted_at": "2026-12-05T12:53:48.873+00:00"
         },
         {
           "scheduled_at": "2026-08-16T19:52:00+09:00",
@@ -1925,6 +1941,11 @@
         {
           "scheduled_at": "2026-12-08T16:33:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -2312,6 +2333,11 @@
           "scheduled_at": "2026-10-28T11:08:00+09:00",
           "registered_at": "2026-10-20",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -2387,6 +2413,11 @@
         {
           "scheduled_at": "2026-10-28T21:47:00+09:00",
           "registered_at": "2026-10-20",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -5220,6 +5251,11 @@
           "scheduled_at": "2026-12-01T16:33:00+09:00",
           "registered_at": "2026-11-25",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5339,6 +5375,66 @@
         {
           "scheduled_at": "2026-12-10T16:33:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_bedf2d3326": {
+      "text": "既読無視されてるわけじゃない。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T16:33:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3b1dcf8d6c": {
+      "text": "男の『もう連絡しないで』は、二度と会いたくないって意味じゃない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b895715bab": {
+      "text": "復縁するまでは彼から連絡どころか返信も来なくて、",
+      "structure_label": "落差ストーリー型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_07168b3416": {
+      "text": "本音では「これで良かったのかな」ってずっと考えてたみたい。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_74f9bf18c6": {
+      "text": "彼に別れたことを後悔させたいなら、また好きになってもらうよりも、",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T16:33:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]

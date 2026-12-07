@@ -552,6 +552,11 @@
           "scheduled_at": "2026-12-07T16:33:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5594,6 +5599,11 @@
           "scheduled_at": "2026-11-30T21:47:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T16:33:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5713,6 +5723,114 @@
         {
           "scheduled_at": "2026-12-07T14:42:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_34caf922e5": {
+      "text": "存在の大きさに気づいた。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-08T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_53d390ccb0": {
+      "text": "回避型って「別れたくなかった」のに別れた場合ほど、その記憶に蓋をしようとする。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-08T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_cdd88c7011": {
+      "text": "男って元カノが幸せそうにしてるのを知るだけで正直ちょっと複雑な気持ちになってます。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6ca2a853e4": {
+      "text": "振った側の男って「お互いのために別れた」と言いながら「でもまだ気にしてほしい」って矛盾した",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_742f8848c1": {
+      "text": "ほんとこれなんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_bfc2fed250": {
+      "text": "回避型って元カノのことを絶対に忘れないんだよね。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7771dedb2a": {
+      "text": "回避型の男は好きな気持ちが強いほど不安やプレッシャーが重くなる。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f439ee0b0f": {
+      "text": "男はよく「気持ちがなくなった」と簡単に言うけど、その言葉って逃げるための言い訳です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_91393f24f1": {
+      "text": "これは完全同意。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T16:33:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]

@@ -90,6 +90,11 @@
           "scheduled_at": "2026-12-07T11:08:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -232,6 +237,11 @@
         {
           "scheduled_at": "2026-11-25T21:47:00+09:00",
           "registered_at": "2026-11-22",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T21:47:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -546,6 +556,11 @@
         {
           "scheduled_at": "2026-12-05T11:08:00+09:00",
           "registered_at": "2026-12-01",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -1469,6 +1484,11 @@
           "scheduled_at": "2026-12-06T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -1698,6 +1718,11 @@
         {
           "scheduled_at": "2026-12-07T14:42:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -1931,6 +1956,11 @@
         {
           "scheduled_at": "2026-12-08T16:33:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T11:08:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -4299,6 +4329,11 @@
         {
           "scheduled_at": "2026-12-06T16:33:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T16:33:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -7557,6 +7592,11 @@
           "scheduled_at": "2026-11-26T14:42:00+09:00",
           "registered_at": "2026-11-22",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -7581,6 +7621,11 @@
         {
           "scheduled_at": "2026-11-11T16:33:00+09:00",
           "registered_at": "2026-11-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T14:42:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -7677,6 +7722,11 @@
         {
           "scheduled_at": "2026-12-02T19:52:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -7777,6 +7827,11 @@
           "scheduled_at": "2026-12-06T14:42:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -7872,6 +7927,18 @@
         {
           "scheduled_at": "2026-12-08T19:52:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ee60ae4ad2": {
+      "text": "元カレとの関係、一回リセットした方が復縁が早い場合がある。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T16:33:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]

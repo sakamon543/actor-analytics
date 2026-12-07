@@ -391,8 +391,8 @@
       "first_seen_views": 9263,
       "first_seen_at": "2026-09-30T07:38:34.904+00:00",
       "status": "used",
-      "used_count": 2,
-      "last_used_at": "2026-11-04T09:08:21.734555+09:00",
+      "used_count": 3,
+      "last_used_at": "2026-12-07T09:05:10.156499+09:00",
       "sales_followed": true
     },
     "rcyc_696881d60e": {
@@ -497,5 +497,5 @@
       "sales_followed": true
     }
   },
-  "updated_at": "2026-12-04T09:00:15.929635+09:00"
+  "updated_at": "2026-12-07T09:05:10.156499+09:00"
 }

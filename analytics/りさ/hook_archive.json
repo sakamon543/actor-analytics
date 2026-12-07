@@ -402,6 +402,11 @@
           "scheduled_at": "2026-12-05T14:42:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -896,6 +901,11 @@
           "scheduled_at": "2026-12-06T11:08:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -986,6 +996,11 @@
         {
           "scheduled_at": "2026-12-06T19:52:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T21:47:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -1084,7 +1099,8 @@
         {
           "scheduled_at": "2026-10-30T19:52:00+09:00",
           "registered_at": "2026-10-28",
-          "views": null
+          "views": 1934,
+          "posted_at": "2026-12-02T12:53:53.688+00:00"
         },
         {
           "scheduled_at": "2026-11-06T11:08:00+09:00",
@@ -1484,6 +1500,11 @@
           "scheduled_at": "2026-12-05T21:47:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -1859,6 +1880,16 @@
           "scheduled_at": "2026-12-07T16:33:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -2229,6 +2260,11 @@
         {
           "scheduled_at": "2026-12-07T11:08:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -3068,6 +3104,11 @@
         {
           "scheduled_at": "2026-12-05T16:33:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T16:33:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -4316,6 +4357,42 @@
         {
           "scheduled_at": "2026-12-07T19:52:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7b8d9fa73a": {
+      "text": "年下相手は頼ったもん勝ち←これマジだった",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_24d01c3768": {
+      "text": "年下に恋愛対象として見られない理由って「若くないから」とか「年相応に落ち着いてるから」みたいな理由じゃないの",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T16:33:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_82057c7bbb": {
+      "text": "年下男子は7歳差でも普通に本命にするから、年の差で諦めなくていいですよ",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]

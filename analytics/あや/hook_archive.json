@@ -894,6 +894,11 @@
           "scheduled_at": "2026-12-05T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -1184,6 +1189,11 @@
         {
           "scheduled_at": "2026-12-06T14:42:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T16:33:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -3117,6 +3127,11 @@
           "scheduled_at": "2026-12-07T14:42:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -4870,6 +4885,11 @@
           "scheduled_at": "2026-12-05T16:33:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T16:33:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5114,6 +5134,11 @@
           "scheduled_at": "2026-12-05T21:47:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5213,6 +5238,11 @@
         {
           "scheduled_at": "2026-12-07T19:52:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -5324,6 +5354,11 @@
         {
           "scheduled_at": "2026-12-01T14:42:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-08T21:47:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -5438,6 +5473,11 @@
           "scheduled_at": "2026-12-06T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -5509,6 +5549,54 @@
         {
           "scheduled_at": "2026-12-07T16:33:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7f5001348b": {
+      "text": "男性は好意があって避けるより、負い目を感じて距離を取ることの方が多かったりする。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-08T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_534f6609cb": {
+      "text": "『追いすぎて嫌われたんだ…』って思ってる人、待ってほしいんだよね。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_159fa54938": {
+      "text": "元彼の突然の無視や別れって、女性側からすると理不尽すぎて傷つくよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_58bd328a25": {
+      "text": "正直、『男が冷却期間中に元カノを忘れる』って話は100%ありえないよ。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]

@@ -457,6 +457,16 @@
           "scheduled_at": "2026-12-08T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T21:47:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -700,6 +710,11 @@
         {
           "scheduled_at": "2026-12-09T14:42:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T21:47:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -1029,6 +1044,16 @@
         {
           "scheduled_at": "2026-12-07T21:47:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T16:33:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T11:08:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -2187,6 +2212,11 @@
           "scheduled_at": "2026-12-07T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T11:08:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -2844,6 +2874,11 @@
           "scheduled_at": "2026-11-26T11:08:00+09:00",
           "registered_at": "2026-11-22",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
         }
       ]
     },
@@ -3157,6 +3192,11 @@
         {
           "scheduled_at": "2026-10-19T21:47:00+09:00",
           "registered_at": "2026-10-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T19:52:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
@@ -4871,6 +4911,54 @@
         {
           "scheduled_at": "2026-12-09T16:33:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        }
+      ]
+    },
+    "fookid_992db02da1": {
+      "text": "「私のどこがダメだったの」の答えは、たぶん「どこもダメじゃなかった」です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_88604d7ba9": {
+      "text": "「いい子だった」で終わる子が一番多い。嫌なところがないのと、残るのは別。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3249a8afad": {
+      "text": "マチアプで3年、100人以上と会って、そのほとんどを俺から切りました。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T14:42:00+09:00",
+          "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f4c3caaa27": {
+      "text": "男の急なフェードアウトは、嫌いになったサインじゃない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-07",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T16:33:00+09:00",
+          "registered_at": "2026-12-07",
           "views": null
         }
       ]
