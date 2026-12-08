@@ -210,6 +210,11 @@
           "scheduled_at": "2026-12-03T21:47:00+09:00",
           "registered_at": "2026-12-02",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-08",
+          "views": null
         }
       ]
     },
@@ -497,6 +502,11 @@
         {
           "scheduled_at": "2026-12-04T21:47:00+09:00",
           "registered_at": "2026-12-02",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T21:47:00+09:00",
+          "registered_at": "2026-12-08",
           "views": null
         }
       ]
@@ -1052,6 +1062,11 @@
           "scheduled_at": "2026-12-06T14:42:00+09:00",
           "registered_at": "2026-12-05",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T14:42:00+09:00",
+          "registered_at": "2026-12-08",
+          "views": null
         }
       ]
     },
@@ -1351,6 +1366,11 @@
         {
           "scheduled_at": "2026-12-06T16:33:00+09:00",
           "registered_at": "2026-12-05",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T14:42:00+09:00",
+          "registered_at": "2026-12-08",
           "views": null
         }
       ]
@@ -2037,6 +2057,11 @@
         {
           "scheduled_at": "2026-12-04T19:52:00+09:00",
           "registered_at": "2026-12-02",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T14:42:00+09:00",
+          "registered_at": "2026-12-08",
           "views": null
         }
       ]
@@ -3039,6 +3064,11 @@
           "scheduled_at": "2026-10-17T14:42:00+09:00",
           "registered_at": "2026-10-12",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T21:47:00+09:00",
+          "registered_at": "2026-12-08",
+          "views": null
         }
       ]
     },
@@ -3204,6 +3234,11 @@
         {
           "scheduled_at": "2026-12-06T21:47:00+09:00",
           "registered_at": "2026-12-05",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-08",
           "views": null
         }
       ]
@@ -3567,6 +3602,11 @@
         {
           "scheduled_at": "2026-07-13T19:17:00+09:00",
           "registered_at": "2026-07-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T11:08:00+09:00",
+          "registered_at": "2026-12-08",
           "views": null
         }
       ]
@@ -3979,6 +4019,11 @@
         {
           "scheduled_at": "2026-12-06T19:52:00+09:00",
           "registered_at": "2026-12-05",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-09T19:52:00+09:00",
+          "registered_at": "2026-12-08",
           "views": null
         }
       ]
@@ -6141,7 +6186,8 @@
         {
           "scheduled_at": "2026-09-02T21:47:00+09:00",
           "registered_at": "2026-08-31",
-          "views": null
+          "views": 107,
+          "posted_at": "2026-12-05T10:58:07.371+00:00"
         },
         {
           "scheduled_at": "2026-12-05T19:52:00+09:00",
@@ -7640,6 +7686,42 @@
         {
           "scheduled_at": "2026-12-08T19:52:00+09:00",
           "registered_at": "2026-12-05",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d7e294f315": {
+      "text": "男の本音を言うと、追われてる間はその人を好きにならない。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-08",
+      "history": [
+        {
+          "scheduled_at": "2026-12-09T16:33:00+09:00",
+          "registered_at": "2026-12-08",
+          "views": null
+        }
+      ]
+    },
+    "fookid_08e9fcfeb9": {
+      "text": "男は、『毎日話せてる＝距離が近い』とは思っていない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-08",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T11:08:00+09:00",
+          "registered_at": "2026-12-08",
+          "views": null
+        }
+      ]
+    },
+    "fookid_961e2eff79": {
+      "text": "男が『この人、俺のこと意識してる？』と感じる瞬間は、視線の長さだけなんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-08",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T16:33:00+09:00",
+          "registered_at": "2026-12-08",
           "views": null
         }
       ]
