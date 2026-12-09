@@ -2201,6 +2201,11 @@
           "scheduled_at": "2026-12-08T19:52:00+09:00",
           "registered_at": "2026-12-06",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-09",
+          "views": null
         }
       ]
     },
@@ -2390,6 +2395,11 @@
         {
           "scheduled_at": "2026-12-09T11:08:00+09:00",
           "registered_at": "2026-12-06",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T21:47:00+09:00",
+          "registered_at": "2026-12-09",
           "views": null
         }
       ]
@@ -3042,6 +3052,11 @@
         {
           "scheduled_at": "2026-12-07T19:52:00+09:00",
           "registered_at": "2026-12-06",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T11:08:00+09:00",
+          "registered_at": "2026-12-09",
           "views": null
         }
       ]
@@ -5328,6 +5343,11 @@
           "scheduled_at": "2026-12-06T16:33:00+09:00",
           "registered_at": "2026-12-03",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T14:42:00+09:00",
+          "registered_at": "2026-12-09",
+          "views": null
         }
       ]
     },
@@ -6110,6 +6130,11 @@
           "scheduled_at": "2026-12-07T14:42:00+09:00",
           "registered_at": "2026-12-06",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T19:52:00+09:00",
+          "registered_at": "2026-12-09",
+          "views": null
         }
       ]
     },
@@ -6287,6 +6312,11 @@
         {
           "scheduled_at": "2026-12-07T16:33:00+09:00",
           "registered_at": "2026-12-06",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T21:47:00+09:00",
+          "registered_at": "2026-12-09",
           "views": null
         }
       ]
@@ -7638,6 +7668,11 @@
           "scheduled_at": "2026-12-08T21:47:00+09:00",
           "registered_at": "2026-12-06",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T11:08:00+09:00",
+          "registered_at": "2026-12-09",
+          "views": null
         }
       ]
     },
@@ -8283,6 +8318,11 @@
           "scheduled_at": "2026-12-04T16:33:00+09:00",
           "registered_at": "2026-12-03",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-10T16:33:00+09:00",
+          "registered_at": "2026-12-09",
+          "views": null
         }
       ]
     },
@@ -8367,6 +8407,42 @@
         {
           "scheduled_at": "2026-12-09T19:52:00+09:00",
           "registered_at": "2026-12-06",
+          "views": null
+        }
+      ]
+    },
+    "fookid_da3eccc407": {
+      "text": "回避型の男は時間経つほど後悔するから、ブロックされてても諦めなくていいよ。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-09",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T14:42:00+09:00",
+          "registered_at": "2026-12-09",
+          "views": null
+        }
+      ]
+    },
+    "fookid_25278cae67": {
+      "text": "別れてすぐ新しい彼女ができたのは、元カノを忘れたサインじゃないのよ。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-09",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T16:33:00+09:00",
+          "registered_at": "2026-12-09",
+          "views": null
+        }
+      ]
+    },
+    "fookid_792c358328": {
+      "text": "「友達からやり直すのが安全」はウソ。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-09",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T19:52:00+09:00",
+          "registered_at": "2026-12-09",
           "views": null
         }
       ]

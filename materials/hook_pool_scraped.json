@@ -6812,7 +6812,10 @@
       "likes": 105,
       "source": "https://x.com/haru_motokare/status/2081199062683193830",
       "source_handle": "haru_motokare",
-      "collected_at": "2026-09-06"
+      "collected_at": "2026-09-06",
+      "used_by": {
+        "うみこ": "2026-12-09"
+      }
     },
     {
       "pool_id": "hp_c3868b2e6e",
@@ -21491,7 +21494,8 @@
       "collected_at": "2026-10-09",
       "used_by": {
         "かれん": "2026-12-07"
-      }
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_7c060ef7db",
@@ -21724,7 +21728,8 @@
       "collected_at": "2026-09-15",
       "used_by": {
         "かれん": "2026-12-07"
-      }
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_ac9f11eb57",
@@ -21754,7 +21759,8 @@
       "collected_at": "2026-09-29",
       "used_by": {
         "かれん": "2026-12-07"
-      }
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_c44acd8bdc",
@@ -22148,7 +22154,8 @@
       "collected_at": "2026-09-29",
       "used_by": {
         "かれん": "2026-12-07"
-      }
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_7072a29293",
@@ -30924,5 +30931,5 @@
       "collected_at": "2026-09-14"
     }
   ],
-  "updated_at": "2026-12-07T10:02:05.307339+09:00"
+  "updated_at": "2026-12-09T09:08:40.541738+09:00"
 }
