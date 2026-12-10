@@ -1055,6 +1055,11 @@
           "scheduled_at": "2026-12-11T14:42:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -1246,6 +1251,11 @@
         {
           "scheduled_at": "2026-12-12T19:52:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T14:42:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -1696,6 +1706,11 @@
           "scheduled_at": "2026-12-12T11:08:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -1946,6 +1961,11 @@
         {
           "scheduled_at": "2026-12-11T19:52:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T11:08:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -3528,6 +3548,11 @@
         {
           "scheduled_at": "2026-12-09T14:42:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T11:08:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -5435,6 +5460,90 @@
         {
           "scheduled_at": "2026-12-13T16:33:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0bea7fec6e": {
+      "text": "元彼の言う「嫌いになったわけじゃない」ってほんとズルいよねでもこれを言う男性ほど気持ちは残",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_51d995fca9": {
+      "text": "振られてから何度も連絡しちゃったり、「考え直してほしい」って言ったとしても、",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3a8ca33807": {
+      "text": "これ、救われる人めちゃくちゃ多いと思います。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2a91bfa17f": {
+      "text": "彼が今、何を考えてるのか全然分からない。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_231f015e16": {
+      "text": "男って別れた後に吹っ切れて見えるのは、喪失感を隠すために平静を装ってるだけなんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-16T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_349db35f52": {
+      "text": "元彼のインスタを見るのがやめられないなら、意志で我慢しようとしても無理なんだよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-16T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a873f5de2a": {
+      "text": "実は、男性が振った方が復縁の確率ってめちゃくちゃ高いんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-16T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]

@@ -1032,6 +1032,11 @@
           "scheduled_at": "2026-11-23T19:52:00+09:00",
           "registered_at": "2026-11-22",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -1194,6 +1199,11 @@
         {
           "scheduled_at": "2026-12-10T16:33:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T14:42:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -5597,6 +5607,126 @@
         {
           "scheduled_at": "2026-12-10T19:52:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_19fd5c4e05": {
+      "text": "『冷却期間は3ヶ月』←これ、復縁の嘘だよ。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ef19146b45": {
+      "text": "回避型の男にとって『LINEの無視やブロック』って嫌いのサインじゃないんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4818badd12": {
+      "text": "元彼から連絡来ないって人、ちょっと聞いて。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_bc7b714db4": {
+      "text": "男が回避型の場合、復縁の可能性はマジで高いんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_cf95edae8d": {
+      "text": "そっちの記憶が薄れて『一緒にいて楽しかったな』しか残らなくなるんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_85c27b1406": {
+      "text": "元彼が別れ際に急に冷たくなったり、一気に距離を置いて黙り込んだ場合、回避型の可能性が高いんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4e31727d4d": {
+      "text": "回避傾向のある元カレの場合、待ってるだけだと何も進展しないことが多いんだよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e146103e27": {
+      "text": "私の周りに復縁カップル5組いるんだけど、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5d6fe9d9b8": {
+      "text": "実は、男の方が復縁否定派は少ないんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_37a98baae7": {
+      "text": "結局、復縁できる女性って『返信を期待しないで連絡できる人』なんだよね",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]

@@ -2651,6 +2651,11 @@
           "scheduled_at": "2026-12-08T14:42:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -2689,6 +2694,11 @@
         {
           "scheduled_at": "2026-11-23T16:33:00+09:00",
           "registered_at": "2026-11-22",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T16:33:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -2762,6 +2772,11 @@
         {
           "scheduled_at": "2026-11-24T14:42:00+09:00",
           "registered_at": "2026-11-22",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-11T21:47:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -5402,6 +5417,114 @@
         {
           "scheduled_at": "2026-12-10T19:52:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_66d77483f4": {
+      "text": "職場の年下後輩を好きになった人へ。バレたらどうしようで動けないなら、職場恋愛を隠して付き合ってる人は83.7%です",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f2329b91ec": {
+      "text": "好きな人ほど自分から誘うべき、って思ってませんか。年下後輩相手だと逆です",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1f938b1c08": {
+      "text": "年下は『どうせ先輩に相手にされない』と思ってるから動かないだけです",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ea9d51246a": {
+      "text": "職場のランチで2人になりそうな時に「みんなで行きましょう」と言うのは逆効果です",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f313693128": {
+      "text": "職場の年下後輩を好きになった人へ。周りの目が怖くて動けないなら、職場恋愛アリ派は61.8%です",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_fc9f2b6686": {
+      "text": "気になる後輩には自分から話しかけるべき、って思ってませんか。年下相手だと逆です",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e57288e817": {
+      "text": "年下後輩が年上に惹かれるのは、若作りじゃなくて一緒にいて肩の力が抜けるからです",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2218641862": {
+      "text": "年下の後輩は、『いい先輩』と思ってる相手を急に女として見ることができません",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b501b02743": {
+      "text": "追われてる間、年下後輩は自分から動く理由がありません",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]

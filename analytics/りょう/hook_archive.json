@@ -467,6 +467,16 @@
           "scheduled_at": "2026-12-11T21:47:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-14T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -715,6 +725,16 @@
         {
           "scheduled_at": "2026-12-10T21:47:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -1054,6 +1074,11 @@
         {
           "scheduled_at": "2026-12-12T11:08:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -2217,6 +2242,11 @@
           "scheduled_at": "2026-12-11T11:08:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-14T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -2736,6 +2766,11 @@
         {
           "scheduled_at": "2026-12-09T19:52:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T14:42:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -4864,6 +4899,11 @@
           "scheduled_at": "2026-12-06T19:52:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -4959,6 +4999,54 @@
         {
           "scheduled_at": "2026-12-12T16:33:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c8c1c39652": {
+      "text": "男は、「2回会えた＝関係が進んでいる」とは思っていない。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_290bacc4f3": {
+      "text": "2回目が来ない理由って「可愛くないから」とか「他にもっと可愛い子がいたから」じゃないんです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_04f4e9ee2e": {
+      "text": "「いい子だった」で切られる子が一番多い。悪いところがないことと、残るのは別。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-15T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_43002a1a61": {
+      "text": "「また会おうね」と送った日の夜に、もう会わないと決めていました。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-15T16:33:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]

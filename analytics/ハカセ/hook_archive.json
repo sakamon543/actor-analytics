@@ -243,6 +243,11 @@
           "scheduled_at": "2026-12-10T21:47:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-14T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -561,6 +566,11 @@
         {
           "scheduled_at": "2026-12-10T14:42:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-14T11:08:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -981,6 +991,11 @@
         {
           "scheduled_at": "2026-12-06T21:47:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T21:47:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -1489,6 +1504,11 @@
           "scheduled_at": "2026-12-09T19:52:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -1723,6 +1743,11 @@
         {
           "scheduled_at": "2026-12-10T19:52:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -1961,6 +1986,11 @@
         {
           "scheduled_at": "2026-12-11T11:08:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T21:47:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -2230,6 +2260,11 @@
           "scheduled_at": "2026-12-04T21:47:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -2374,6 +2409,11 @@
         {
           "scheduled_at": "2026-12-08T11:08:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T14:42:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -4334,6 +4374,11 @@
         {
           "scheduled_at": "2026-12-09T16:33:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-12T16:33:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -7939,6 +7984,42 @@
         {
           "scheduled_at": "2026-12-11T16:33:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_680c642701": {
+      "text": "男って好意があって避けるより、負い目を感じて距離を取ることの方が多いんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ac39008a31": {
+      "text": "別れを伝えてきた時の男の本心は、「嫌いになった」じゃない。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d42ca2a2a9": {
+      "text": "男は、「好きだった相手」と簡単に友達からはやり直せない",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]

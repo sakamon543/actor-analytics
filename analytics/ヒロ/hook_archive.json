@@ -557,6 +557,11 @@
           "scheduled_at": "2026-12-10T19:52:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-13T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -5831,6 +5836,126 @@
         {
           "scheduled_at": "2026-12-10T16:33:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_58d62df9c8": {
+      "text": "男にとって元カノは特別枠。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8103c03fd2": {
+      "text": "ぶっちゃけ別れてすぐの男には冷たいくらいの態度で接して丁度いいです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0aa9217d21": {
+      "text": "『男は好きなら冷たくしない』はガチで嘘です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-11T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d714e0d601": {
+      "text": "運命の人とは、一回離れてもまた戻る。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f5b80fd5a9": {
+      "text": "男にとって「こんな自分でもいいと言ってくれた元カノ」は忘れられないしその言葉は一生消えない",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_98f1ec3e4c": {
+      "text": "元彼が「戻りたい」って思う女性って、",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6fbbed42b4": {
+      "text": "言ってしまえば東大にノー勉で入りたいと言ってるようなものなんですよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-12T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0d1d12c63c": {
+      "text": "逃げた男がすぐに「戻りたい」と言わないのは、未練がないからじゃない。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3b862d94ff": {
+      "text": "復縁したいなら、",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_399fc71008": {
+      "text": "復縁がうまくいかない理由のほとんどは回避型の矛盾を知らないこと。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-13T16:33:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]

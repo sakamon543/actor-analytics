@@ -438,6 +438,11 @@
           "scheduled_at": "2026-12-12T16:33:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T16:33:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -1594,6 +1599,11 @@
         {
           "scheduled_at": "2026-12-13T21:47:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T21:47:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -3361,6 +3371,11 @@
           "scheduled_at": "2026-12-08T19:52:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -3675,6 +3690,11 @@
           "scheduled_at": "2026-12-10T11:08:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T11:08:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -3755,6 +3775,11 @@
         {
           "scheduled_at": "2026-12-02T11:08:00+09:00",
           "registered_at": "2026-11-25",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -3900,6 +3925,11 @@
         {
           "scheduled_at": "2026-12-12T21:47:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T19:52:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -5437,6 +5467,11 @@
           "scheduled_at": "2026-12-12T14:42:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-15T21:47:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -5496,6 +5531,11 @@
         {
           "scheduled_at": "2026-11-28T19:52:00+09:00",
           "registered_at": "2026-11-22",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T14:42:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
@@ -5610,7 +5650,8 @@
         {
           "scheduled_at": "2026-12-02T19:52:00+09:00",
           "registered_at": "2026-11-25",
-          "views": null
+          "views": 16,
+          "posted_at": "2026-12-08T07:37:25.533+00:00"
         },
         {
           "scheduled_at": "2026-12-05T19:52:00+09:00",
@@ -5773,6 +5814,11 @@
           "scheduled_at": "2026-12-13T11:08:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T19:52:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
         }
       ]
     },
@@ -5796,6 +5842,42 @@
         {
           "scheduled_at": "2026-12-14T16:33:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5d1e1b2393": {
+      "text": "今元彼に全く相手されてなかったり、冷たくされてると辛いよね。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-15T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1c19aeac0a": {
+      "text": "男は、「時間を置けば気持ちが戻る」とは思っていない",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-16T14:42:00+09:00",
+          "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f9a4871f7d": {
+      "text": "これ言ったら復縁したい子に嫌われるかもしれないけど言うね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-10",
+      "history": [
+        {
+          "scheduled_at": "2026-12-17T16:33:00+09:00",
+          "registered_at": "2026-12-10",
           "views": null
         }
       ]
