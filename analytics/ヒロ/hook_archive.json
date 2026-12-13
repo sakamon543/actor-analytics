@@ -562,6 +562,11 @@
           "scheduled_at": "2026-12-13T19:52:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T19:52:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
         }
       ]
     },
@@ -5956,6 +5961,126 @@
         {
           "scheduled_at": "2026-12-13T16:33:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9a01ccea23": {
+      "text": "言ってしまえば、東大にノー勉で入りたいと言ってるようなものなんですよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T16:33:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_387fcca4b5": {
+      "text": "多くの人が別れを「自分が足りなかった証拠」だと感じるけど、そうじゃない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T19:52:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_42105ccd45": {
+      "text": "本当に好きな相手にだけ、不安が暴走して距離を置いてしまうのが回避型。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-14T21:47:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7bef5f58ba": {
+      "text": "正直に言うけど、僕が彼女を振ったとき、本当は「好きなのに無理」って気持ちだった。",
+      "structure_label": "男性当事者の本音型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-15T11:08:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_29fbfca867": {
+      "text": "正直、追いLINEをしてしまっても終わりじゃないです。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-15T14:42:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a178f65bda": {
+      "text": "回避型が元カノに距離を置く心理はこれ→好きだからこそうまくできない自分が怖いんですよ。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-15T19:52:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0021c39cd7": {
+      "text": "元彼と別れて何度も会ってる人より『全く会えない、連絡もない人』の方が復縁はしやすいです。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-15T21:47:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_07192daad7": {
+      "text": "これ言い過ぎかもだけど、『男ってマジで元カノは俺のもの』って勘違いしてる。",
+      "structure_label": "男性当事者の本音型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-16T11:08:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9d7df8c4b4": {
+      "text": "元回避型として、これは核心です。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-16T14:42:00+09:00",
+          "registered_at": "2026-12-13",
+          "views": null
+        }
+      ]
+    },
+    "fookid_bea96d5171": {
+      "text": "別れてから本当の価値を知るのは実は男性の方が多い。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-13",
+      "history": [
+        {
+          "scheduled_at": "2026-12-16T16:33:00+09:00",
+          "registered_at": "2026-12-13",
           "views": null
         }
       ]
