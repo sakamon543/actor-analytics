@@ -1060,6 +1060,11 @@
           "scheduled_at": "2026-12-15T19:52:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -1256,6 +1261,11 @@
         {
           "scheduled_at": "2026-12-15T14:42:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T19:52:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -1711,6 +1721,11 @@
           "scheduled_at": "2026-12-15T21:47:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -1966,6 +1981,11 @@
         {
           "scheduled_at": "2026-12-15T11:08:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T14:42:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -3360,6 +3380,11 @@
           "scheduled_at": "2026-11-04T19:52:00+09:00",
           "registered_at": "2026-10-26",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -3599,6 +3624,11 @@
         {
           "scheduled_at": "2026-10-27T16:33:00+09:00",
           "registered_at": "2026-10-20",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T14:42:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -4008,6 +4038,11 @@
         {
           "scheduled_at": "2026-10-14T16:33:00+09:00",
           "registered_at": "2026-10-11",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T16:33:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -5544,6 +5579,66 @@
         {
           "scheduled_at": "2026-12-16T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_86854d001a": {
+      "text": "復縁で辛いのって今まで1番近くにいた人がある日急に他人以下みたいになることだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-17T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e9c6a4c035": {
+      "text": "復縁に『自立が大事』ってよく言うけど、これ勘違いされがちなんです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-17T21:47:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8dbc02339c": {
+      "text": "元彼に「会えない？」",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T21:47:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c39883011c": {
+      "text": "知らない女性多いけど、男は元カノに未練がある時ほど「連絡しない」を選択するんですよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-19T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0e6146707b": {
+      "text": "『本当に好きなら手放さない』はウソ",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-19T19:52:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]

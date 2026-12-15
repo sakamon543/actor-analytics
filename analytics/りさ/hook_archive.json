@@ -412,6 +412,11 @@
           "scheduled_at": "2026-12-11T14:42:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -742,6 +747,11 @@
           "scheduled_at": "2026-12-12T21:47:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -920,6 +930,11 @@
         {
           "scheduled_at": "2026-12-11T16:33:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T19:52:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -1530,6 +1545,11 @@
           "scheduled_at": "2026-12-11T21:47:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T21:47:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -1920,6 +1940,11 @@
           "scheduled_at": "2026-12-12T11:08:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -2300,6 +2325,11 @@
         {
           "scheduled_at": "2026-12-12T14:42:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T21:47:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -3155,6 +3185,11 @@
           "scheduled_at": "2026-12-11T19:52:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -3639,7 +3674,8 @@
         {
           "scheduled_at": "2026-12-13T16:33:00+09:00",
           "registered_at": "2026-12-10",
-          "views": null
+          "views": 21,
+          "posted_at": "2026-12-13T07:36:46.894+00:00"
         }
       ]
     },
@@ -4468,6 +4504,42 @@
         {
           "scheduled_at": "2026-12-13T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b7eb21ae07": {
+      "text": "年下男子の「しっかりしてますね」は、好意のサインじゃない",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2f1a6caa0f": {
+      "text": "年下男子が「この人じゃなきゃ」と本気になる年上には、はっきりした共通点があるんです。若さでも、美貌でも、包容力でもありません。それは、彼の前で弱音を言えること。ちゃんとしてる人ほど、彼の中では『俺がいなくても平気な人』になります。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6288239c4b": {
+      "text": "年下男子が離れるとき『年の差』より圧倒的に多いのが『完璧すぎたこと』",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T19:52:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]

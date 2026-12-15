@@ -572,6 +572,11 @@
           "scheduled_at": "2026-12-14T11:08:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -996,6 +1001,11 @@
         {
           "scheduled_at": "2026-12-13T21:47:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T21:47:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -1509,6 +1519,11 @@
           "scheduled_at": "2026-12-12T19:52:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -1748,6 +1763,11 @@
         {
           "scheduled_at": "2026-12-13T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T11:08:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -1991,6 +2011,11 @@
         {
           "scheduled_at": "2026-12-12T21:47:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T21:47:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -2414,6 +2439,11 @@
         {
           "scheduled_at": "2026-12-13T14:42:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T14:42:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -4380,6 +4410,11 @@
           "scheduled_at": "2026-12-12T16:33:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -6333,6 +6368,11 @@
           "scheduled_at": "2026-09-06T19:52:00+09:00",
           "registered_at": "2026-09-03",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -7518,6 +7558,11 @@
           "scheduled_at": "2026-12-05T16:33:00+09:00",
           "registered_at": "2026-12-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -7878,6 +7923,11 @@
           "scheduled_at": "2026-12-09T14:42:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -8021,6 +8071,30 @@
         {
           "scheduled_at": "2026-12-14T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3ff3ddd69c": {
+      "text": "男の本音を言うと、毎日連絡が来てる間は復縁を考えない",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0499966d40": {
+      "text": "元カレとの関係、一度完全にリセットした方がいい場合がある。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T19:52:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]

@@ -477,6 +477,16 @@
           "scheduled_at": "2026-12-14T14:42:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -735,6 +745,11 @@
         {
           "scheduled_at": "2026-12-15T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T21:47:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -1079,6 +1094,16 @@
         {
           "scheduled_at": "2026-12-13T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T14:42:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -2247,6 +2272,11 @@
           "scheduled_at": "2026-12-14T11:08:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -2914,6 +2944,11 @@
           "scheduled_at": "2026-12-10T19:52:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -3152,6 +3187,11 @@
           "registered_at": "2026-09-03",
           "views": 1,
           "posted_at": "2026-09-05T10:59:47.433+00:00"
+        },
+        {
+          "scheduled_at": "2026-12-18T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -5047,6 +5087,54 @@
         {
           "scheduled_at": "2026-12-15T16:33:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_83dc683be0": {
+      "text": "男が急に連絡をやめるとき「嫌いになった」より圧倒的に多いのが『違和感が一個残った』だよ。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-17T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4257dbf077": {
+      "text": "マチアプ3年で100人以上と会って、そのほとんどを俺から切りました。正直、最低だと思ってます。",
+      "structure_label": "当事者告白型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-17T21:47:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e429567a5d": {
+      "text": "「私のどこがダメだったの」の答えは、「どこもダメじゃなかった」です。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a915371176": {
+      "text": "結局、最後まで消えずに残る子って『好かれようとしてない子』なんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T19:52:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]

@@ -443,6 +443,16 @@
           "scheduled_at": "2026-12-15T16:33:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -1604,6 +1614,11 @@
         {
           "scheduled_at": "2026-12-16T21:47:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T21:47:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -3078,6 +3093,11 @@
           "scheduled_at": "2026-09-13T19:52:00+09:00",
           "registered_at": "2026-09-12",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -3375,6 +3395,11 @@
         {
           "scheduled_at": "2026-12-17T11:08:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T14:42:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -3695,6 +3720,11 @@
           "scheduled_at": "2026-12-16T11:08:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -3930,6 +3960,11 @@
         {
           "scheduled_at": "2026-12-15T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T19:52:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -5756,6 +5791,11 @@
           "scheduled_at": "2026-12-10T14:42:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -5855,6 +5895,11 @@
           "scheduled_at": "2026-12-15T14:42:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -5878,6 +5923,35 @@
         {
           "scheduled_at": "2026-12-17T16:33:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_68ffc189c8": {
+      "text": "男性は好意があって避けるより、負い目を感じて距離を取ることの方が多いんですよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T21:47:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c00b118150": {
+      "text": "回避型は自己防衛で別れを選ぶから、振った瞬間から後悔が始まってるんです。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-20T11:08:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]

@@ -2092,6 +2092,11 @@
           "scheduled_at": "2026-12-08T16:33:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T11:08:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -2254,6 +2259,11 @@
           "scheduled_at": "2026-12-08T19:52:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T16:33:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -2342,6 +2352,11 @@
         {
           "scheduled_at": "2026-12-10T11:08:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T19:52:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -2488,6 +2503,11 @@
         {
           "scheduled_at": "2026-12-09T11:08:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T21:47:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -2655,6 +2675,11 @@
         {
           "scheduled_at": "2026-12-11T14:42:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T14:42:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -3968,6 +3993,11 @@
           "scheduled_at": "2026-10-15T11:08:00+09:00",
           "registered_at": "2026-10-13",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-16T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
         }
       ]
     },
@@ -4161,6 +4191,11 @@
         {
           "scheduled_at": "2026-10-16T14:42:00+09:00",
           "registered_at": "2026-10-13",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T11:08:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
@@ -5525,6 +5560,66 @@
         {
           "scheduled_at": "2026-12-13T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        }
+      ]
+    },
+    "fookid_dc2076d8a2": {
+      "text": "後輩に「彼氏いないんですか？」って聞かれて「いないですよー」で終わらせた日、彼はもう確認を済ませてます。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-17T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a660c438e7": {
+      "text": "年下が年上に惹かれる理由って、若さの反対側にある「気をつかわなくていい時間」の方です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-17T19:52:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ad1b78589c": {
+      "text": "飲み会で彼の隣を確保して二時間話し続けるのは、大チャンスの一番もったいない潰し方です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-17T21:47:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_73e645b1de": {
+      "text": "年下の後輩は、「年上だから恋愛対象外」とは思っていない。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T14:42:00+09:00",
+          "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7a3d76d717": {
+      "text": "年下の後輩が動かない理由って「年上に興味がない」より圧倒的に多いのが『どうせ相手にされない』です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-15",
+      "history": [
+        {
+          "scheduled_at": "2026-12-18T16:33:00+09:00",
+          "registered_at": "2026-12-15",
           "views": null
         }
       ]
