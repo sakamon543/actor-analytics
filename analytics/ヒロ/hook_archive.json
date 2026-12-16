@@ -567,6 +567,11 @@
           "scheduled_at": "2026-12-16T19:52:00+09:00",
           "registered_at": "2026-12-13",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T19:52:00+09:00",
+          "registered_at": "2026-12-16",
+          "views": null
         }
       ]
     },
@@ -5974,6 +5979,11 @@
           "scheduled_at": "2026-12-14T16:33:00+09:00",
           "registered_at": "2026-12-13",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T16:33:00+09:00",
+          "registered_at": "2026-12-16",
+          "views": null
         }
       ]
     },
@@ -5985,6 +5995,11 @@
         {
           "scheduled_at": "2026-12-14T19:52:00+09:00",
           "registered_at": "2026-12-13",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T19:52:00+09:00",
+          "registered_at": "2026-12-16",
           "views": null
         }
       ]
@@ -5998,6 +6013,11 @@
           "scheduled_at": "2026-12-14T21:47:00+09:00",
           "registered_at": "2026-12-13",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-17T21:47:00+09:00",
+          "registered_at": "2026-12-16",
+          "views": null
         }
       ]
     },
@@ -6009,6 +6029,11 @@
         {
           "scheduled_at": "2026-12-15T11:08:00+09:00",
           "registered_at": "2026-12-13",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T11:08:00+09:00",
+          "registered_at": "2026-12-16",
           "views": null
         }
       ]
@@ -6022,6 +6047,11 @@
           "scheduled_at": "2026-12-15T14:42:00+09:00",
           "registered_at": "2026-12-13",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T14:42:00+09:00",
+          "registered_at": "2026-12-16",
+          "views": null
         }
       ]
     },
@@ -6033,6 +6063,11 @@
         {
           "scheduled_at": "2026-12-15T19:52:00+09:00",
           "registered_at": "2026-12-13",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T19:52:00+09:00",
+          "registered_at": "2026-12-16",
           "views": null
         }
       ]
@@ -6046,6 +6081,11 @@
           "scheduled_at": "2026-12-15T21:47:00+09:00",
           "registered_at": "2026-12-13",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-18T21:47:00+09:00",
+          "registered_at": "2026-12-16",
+          "views": null
         }
       ]
     },
@@ -6057,6 +6097,11 @@
         {
           "scheduled_at": "2026-12-16T11:08:00+09:00",
           "registered_at": "2026-12-13",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T11:08:00+09:00",
+          "registered_at": "2026-12-16",
           "views": null
         }
       ]
@@ -6070,6 +6115,11 @@
           "scheduled_at": "2026-12-16T14:42:00+09:00",
           "registered_at": "2026-12-13",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T14:42:00+09:00",
+          "registered_at": "2026-12-16",
+          "views": null
         }
       ]
     },
@@ -6081,6 +6131,11 @@
         {
           "scheduled_at": "2026-12-16T16:33:00+09:00",
           "registered_at": "2026-12-13",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T16:33:00+09:00",
+          "registered_at": "2026-12-16",
           "views": null
         }
       ]
