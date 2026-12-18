@@ -1065,6 +1065,11 @@
           "scheduled_at": "2026-12-17T16:33:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -1266,6 +1271,11 @@
         {
           "scheduled_at": "2026-12-17T19:52:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T14:42:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -1726,6 +1736,11 @@
           "scheduled_at": "2026-12-18T11:08:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -1986,6 +2001,11 @@
         {
           "scheduled_at": "2026-12-18T14:42:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -2312,7 +2332,8 @@
         {
           "scheduled_at": "2026-08-17T19:52:00+09:00",
           "registered_at": "2026-08-15",
-          "views": null
+          "views": 24,
+          "posted_at": "2026-12-13T02:14:24.866+00:00"
         },
         {
           "scheduled_at": "2026-09-16T11:08:00+09:00",
@@ -2377,6 +2398,11 @@
         {
           "scheduled_at": "2026-12-13T11:08:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T11:08:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -3701,6 +3727,11 @@
         {
           "scheduled_at": "2026-09-26T14:42:00+09:00",
           "registered_at": "2026-09-23",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T14:42:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -5592,6 +5623,11 @@
           "scheduled_at": "2026-12-17T14:42:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -5603,6 +5639,11 @@
         {
           "scheduled_at": "2026-12-17T21:47:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T11:08:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -5639,6 +5680,54 @@
         {
           "scheduled_at": "2026-12-19T19:52:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1af846d32a": {
+      "text": "ブロックされても復縁はできる。追いLINE100通送った私が証拠。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-20T21:47:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c3f6bf28ce": {
+      "text": "元彼に「会えない？",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T21:47:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_84c3bd519e": {
+      "text": "元彼の別れ際の冷たさは、嫌いになった証拠じゃないんだよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-22T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_20e214a02e": {
+      "text": "振った側の男ほど、元カノに未練たらたらになるんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-22T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]

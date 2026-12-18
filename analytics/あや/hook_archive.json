@@ -899,6 +899,11 @@
           "scheduled_at": "2026-12-10T11:08:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -1096,6 +1101,11 @@
           "scheduled_at": "2026-12-18T14:42:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -1209,6 +1219,11 @@
         {
           "scheduled_at": "2026-12-13T14:42:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T21:47:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -3219,6 +3234,11 @@
           "scheduled_at": "2026-11-22T11:08:00+09:00",
           "registered_at": "2026-11-19",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T11:08:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -3534,6 +3554,11 @@
         {
           "scheduled_at": "2026-09-19T19:52:00+09:00",
           "registered_at": "2026-09-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -5822,6 +5847,90 @@
         {
           "scheduled_at": "2026-12-18T16:33:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e232f4219b": {
+      "text": "男が復縁を意識するのって『元カノはもう俺のこと忘れたかも』って思ったときだったりする。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-19T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_70e36d2547": {
+      "text": "男って別れた後に連絡を断つけど、",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-19T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_717139e762": {
+      "text": "未読スルーって、既読無視より『もう見たくもないんだ』って感じるんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-19T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7c49adbc71": {
+      "text": "男が別れ話で『もう話すことない』『会っても意味ない』って頑なになるとき、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-19T21:47:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_fa5adef56d": {
+      "text": "回避型は放ってそっとしてくれてるとわかると、復縁したくなる人が多いんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-20T11:08:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2be94e6a59": {
+      "text": "女性って一度気持ちが冷めたら終わりだけど、",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-20T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_751a3cdcc0": {
+      "text": "男にとって『重いくらい一途に尽くしてくれた元カノ』はガチで特別だし忘れられないんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T16:33:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]

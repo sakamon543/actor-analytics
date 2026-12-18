@@ -417,6 +417,11 @@
           "scheduled_at": "2026-12-16T19:52:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -752,6 +757,11 @@
           "scheduled_at": "2026-12-18T14:42:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -936,6 +946,16 @@
           "scheduled_at": "2026-12-17T19:52:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T11:08:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -1036,6 +1056,11 @@
         {
           "scheduled_at": "2026-12-12T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T21:47:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -1550,6 +1575,11 @@
           "scheduled_at": "2026-12-16T21:47:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -1945,6 +1975,16 @@
           "scheduled_at": "2026-12-17T11:08:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T21:47:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T11:08:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -2330,6 +2370,11 @@
         {
           "scheduled_at": "2026-12-17T21:47:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -3190,6 +3235,11 @@
           "scheduled_at": "2026-12-16T16:33:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -3674,7 +3724,7 @@
         {
           "scheduled_at": "2026-12-13T16:33:00+09:00",
           "registered_at": "2026-12-10",
-          "views": 21,
+          "views": 34,
           "posted_at": "2026-12-13T07:36:46.894+00:00"
         }
       ]
@@ -4540,6 +4590,30 @@
         {
           "scheduled_at": "2026-12-18T19:52:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_483ca57c60": {
+      "text": "年下男子の丁寧な敬語は、距離を置かれてるサインじゃない",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e98bb3c48e": {
+      "text": "年下男子の本音を言うと、ちゃんとしてる年上には最初から手を伸ばさない",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]

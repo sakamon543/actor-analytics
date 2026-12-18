@@ -22687,7 +22687,10 @@
       "likes": 22,
       "source": "https://x.com/nagikoi1/status/2086592105728868854",
       "source_handle": "nagikoi1",
-      "collected_at": "2026-08-25"
+      "collected_at": "2026-08-25",
+      "used_by": {
+        "かれん": "2026-12-18"
+      }
     },
     {
       "pool_id": "hp_515b54d32f",
@@ -22824,7 +22827,10 @@
       "likes": 27,
       "source": "https://x.com/karen_fukuen/status/2075436123220742238",
       "source_handle": "karen_fukuen",
-      "collected_at": "2026-07-31"
+      "collected_at": "2026-07-31",
+      "used_by": {
+        "かれん": "2026-12-18"
+      }
     },
     {
       "pool_id": "hp_8d5696fdea",
@@ -22856,7 +22862,10 @@
       "likes": 21,
       "source": "https://x.com/okoteruyo1/status/2098248538782310618",
       "source_handle": "okoteruyo1",
-      "collected_at": "2026-09-15"
+      "collected_at": "2026-09-15",
+      "used_by": {
+        "かれん": "2026-12-18"
+      }
     },
     {
       "pool_id": "hp_bcedda0acd",
@@ -31022,5 +31031,5 @@
       "collected_at": "2026-09-14"
     }
   ],
-  "updated_at": "2026-12-16T09:04:14.280225+09:00"
+  "updated_at": "2026-12-18T10:03:37.565209+09:00"
 }

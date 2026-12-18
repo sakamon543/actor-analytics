@@ -95,6 +95,11 @@
           "scheduled_at": "2026-12-10T11:08:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -247,6 +252,11 @@
         {
           "scheduled_at": "2026-12-14T14:42:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T21:47:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -576,6 +586,11 @@
         {
           "scheduled_at": "2026-12-17T14:42:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T14:42:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -1006,6 +1021,11 @@
         {
           "scheduled_at": "2026-12-17T21:47:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T14:42:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -1524,6 +1544,11 @@
           "scheduled_at": "2026-12-16T19:52:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -1768,6 +1793,11 @@
         {
           "scheduled_at": "2026-12-17T11:08:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T11:08:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -2016,6 +2046,11 @@
         {
           "scheduled_at": "2026-12-16T21:47:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T11:08:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -4415,6 +4450,11 @@
           "scheduled_at": "2026-12-16T16:33:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -6422,6 +6462,11 @@
           "scheduled_at": "2026-12-07T19:52:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T21:47:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -6712,6 +6757,11 @@
         {
           "scheduled_at": "2026-12-02T16:33:00+09:00",
           "registered_at": "2026-11-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T16:33:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -8095,6 +8145,30 @@
         {
           "scheduled_at": "2026-12-18T19:52:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a8052433e5": {
+      "text": "男って好意があって避けるより、負い目を感じて距離を取ることの方が多いんだよ。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-19T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_782e7dec88": {
+      "text": "男の本音を言うと、追われてる間は復縁を考えない",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]

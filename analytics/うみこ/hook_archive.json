@@ -2221,6 +2221,11 @@
           "scheduled_at": "2026-12-14T19:52:00+09:00",
           "registered_at": "2026-12-12",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -2425,6 +2430,11 @@
         {
           "scheduled_at": "2026-12-17T11:08:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T21:47:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -3092,6 +3102,11 @@
         {
           "scheduled_at": "2026-12-16T21:47:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T16:33:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -6185,6 +6200,11 @@
           "scheduled_at": "2026-12-16T16:33:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -6377,6 +6397,11 @@
         {
           "scheduled_at": "2026-12-16T19:52:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T21:47:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -6942,6 +6967,11 @@
         {
           "scheduled_at": "2026-12-18T11:08:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T11:08:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -8212,6 +8242,11 @@
           "scheduled_at": "2026-11-21T14:42:00+09:00",
           "registered_at": "2026-11-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -8255,6 +8290,11 @@
         {
           "scheduled_at": "2026-12-14T14:42:00+09:00",
           "registered_at": "2026-12-12",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-19T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -8474,6 +8514,11 @@
           "scheduled_at": "2026-12-09T14:42:00+09:00",
           "registered_at": "2026-12-06",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-20T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -8594,6 +8639,42 @@
         {
           "scheduled_at": "2026-12-18T16:33:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_906a41769a": {
+      "text": "男の既読スルーは、嫌いになった証拠じゃないのよ。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-20T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8583432488": {
+      "text": "回避型の男は時間が経つほど後悔するから、ブロックされてても諦めなくていいよ。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T11:08:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_24954b98c4": {
+      "text": "男が復縁を決意する時、『好き』より圧倒的に動かすのが『罪悪感』。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]

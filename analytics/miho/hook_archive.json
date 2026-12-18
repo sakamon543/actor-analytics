@@ -453,6 +453,11 @@
           "scheduled_at": "2026-12-20T19:52:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -1620,6 +1625,11 @@
           "scheduled_at": "2026-12-19T21:47:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T16:33:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -2575,6 +2585,11 @@
         {
           "scheduled_at": "2026-12-11T11:08:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-21T21:47:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -3725,6 +3740,11 @@
           "scheduled_at": "2026-12-19T11:08:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -3810,6 +3830,11 @@
         {
           "scheduled_at": "2026-12-17T19:52:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T11:08:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -3965,6 +3990,11 @@
         {
           "scheduled_at": "2026-12-18T19:52:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T14:42:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
@@ -5859,6 +5889,11 @@
           "scheduled_at": "2026-12-16T19:52:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T21:47:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -5911,7 +5946,8 @@
         {
           "scheduled_at": "2026-12-16T14:42:00+09:00",
           "registered_at": "2026-12-10",
-          "views": null
+          "views": 1,
+          "posted_at": "2026-12-16T05:46:40.891+00:00"
         }
       ]
     },
@@ -5941,6 +5977,11 @@
           "scheduled_at": "2026-12-18T21:47:00+09:00",
           "registered_at": "2026-12-15",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T11:08:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
         }
       ]
     },
@@ -5952,6 +5993,54 @@
         {
           "scheduled_at": "2026-12-20T11:08:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        }
+      ]
+    },
+    "fookid_06286948b5": {
+      "text": "「冷却期間は長いほどいい」って思ってる人にこれ見て！",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0d4d88b18f": {
+      "text": "これ「重すぎる」って振られたからこそ本当にわかる！",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-21T19:52:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_362ce0372f": {
+      "text": "復縁できる人とできない人の差は、可愛さでも運でもなくて『別れたあとの不安をコントロールできたか』だけなんです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T14:42:00+09:00",
+          "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9408936815": {
+      "text": "元彼の沈黙は『気持ちがない証拠』じゃないんです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-18",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T19:52:00+09:00",
+          "registered_at": "2026-12-18",
           "views": null
         }
       ]
