@@ -2107,6 +2107,11 @@
           "scheduled_at": "2026-12-19T16:33:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T16:33:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -2278,6 +2283,11 @@
         {
           "scheduled_at": "2026-12-19T19:52:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T19:52:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -2534,6 +2544,11 @@
           "scheduled_at": "2026-12-20T11:08:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T21:47:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -2705,6 +2720,16 @@
         {
           "scheduled_at": "2026-12-16T14:42:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T14:42:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T14:42:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -3444,6 +3469,11 @@
         {
           "scheduled_at": "2026-11-07T19:52:00+09:00",
           "registered_at": "2026-11-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T14:42:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -5722,6 +5752,78 @@
         {
           "scheduled_at": "2026-12-21T19:52:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_87379cf635": {
+      "text": "年下の後輩は、「よく話しかけてくれる＝脈あり」とは思っていません。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T11:08:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6930750971": {
+      "text": "職場の飲み会で彼の隣をキープして話し続けるのは、大チャンスを自分で潰す行動です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T19:52:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7121460701": {
+      "text": "職場の年下後輩を好きになった人へ。バレたらどうしようで動けないなら、職場恋愛を隠して付き合ってる人は83.7%です。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T21:47:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a3527b3f79": {
+      "text": "年下男性が年上に求めてるのは、若く見える外見じゃなくて一緒にいて肩の力が抜ける安心感です。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-24T11:08:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1ff537b1a8": {
+      "text": "年下後輩が相手なら、好きな人ほど自分から誘うべきは逆です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-24T16:33:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1090b22e50": {
+      "text": "後輩が動かない理由で「先輩に興味がない」より圧倒的に多いのが「どうせ相手にされない」です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-24T19:52:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]

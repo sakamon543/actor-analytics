@@ -422,6 +422,11 @@
           "scheduled_at": "2026-12-19T16:33:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T16:33:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -762,6 +767,11 @@
           "scheduled_at": "2026-12-20T14:42:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T19:52:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -956,6 +966,11 @@
           "scheduled_at": "2026-12-21T14:42:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T21:47:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -1061,6 +1076,11 @@
         {
           "scheduled_at": "2026-12-20T21:47:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T11:08:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -1580,6 +1600,11 @@
           "scheduled_at": "2026-12-19T19:52:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T11:08:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -1985,6 +2010,11 @@
           "scheduled_at": "2026-12-21T11:08:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T14:42:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -2375,6 +2405,11 @@
         {
           "scheduled_at": "2026-12-20T19:52:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T21:47:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -3240,6 +3275,11 @@
           "scheduled_at": "2026-12-19T14:42:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T19:52:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -3557,6 +3597,11 @@
         {
           "scheduled_at": "2026-11-13T14:42:00+09:00",
           "registered_at": "2026-11-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T14:42:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -4614,6 +4659,30 @@
         {
           "scheduled_at": "2026-12-21T19:52:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_252cdef247": {
+      "text": "年下男子の本音は、わかりやすい言葉には出てきません。彼らは年上に軽く見られたくない意識がまず先に立つから、『好き』も『会いたい』もぐっと飲み込むんです。あなたが待ってるはっきりした一言は、このままだと来ないままです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-24T16:33:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0af8a378e2": {
+      "text": "年下男子が距離を置くとき、「興味がなくなった」より圧倒的に多いのが『年上に重いと思われたくない』です",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-24T19:52:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]

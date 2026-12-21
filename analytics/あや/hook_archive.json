@@ -904,6 +904,11 @@
           "scheduled_at": "2026-12-20T19:52:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T21:47:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -1224,6 +1229,11 @@
         {
           "scheduled_at": "2026-12-20T21:47:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-22T16:33:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -3167,6 +3177,11 @@
           "scheduled_at": "2026-12-10T14:42:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T14:42:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -3605,6 +3620,11 @@
         {
           "scheduled_at": "2026-11-19T16:33:00+09:00",
           "registered_at": "2026-11-16",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T14:42:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -5908,6 +5928,11 @@
           "scheduled_at": "2026-12-20T11:08:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T11:08:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -5920,6 +5945,11 @@
           "scheduled_at": "2026-12-20T14:42:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T11:08:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -5931,6 +5961,78 @@
         {
           "scheduled_at": "2026-12-21T16:33:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6ef3e75aad": {
+      "text": "男が復縁を意識するのって『元カノはもう俺のこと忘れたかも』と思うときだったりする。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-22T14:42:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_28cf81e495": {
+      "text": "未読スルーって、既読無視より『もう見たくもないんだ』って感じるよね。",
+      "structure_label": "共感命題型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-22T19:52:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_14026a1402": {
+      "text": "男が別れ話で『もう話すことない』『会っても意味ない』って頑なになるときってね、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T19:52:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e0b7590cda": {
+      "text": "実は女性より、男の方が復縁否定派は少ないんだよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T21:47:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_80c268e253": {
+      "text": "男が別れた後に連絡を断つのってね、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-24T16:33:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_467e7ff6b1": {
+      "text": "復縁できない理由って『冷却期間が短すぎたから』とか『LINEの間隔をミスったから』みたいな理由じゃないの",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-24T19:52:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]

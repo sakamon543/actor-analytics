@@ -1070,6 +1070,11 @@
           "scheduled_at": "2026-12-20T16:33:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T11:08:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -1276,6 +1281,11 @@
         {
           "scheduled_at": "2026-12-21T14:42:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T14:42:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -1741,6 +1751,11 @@
           "scheduled_at": "2026-12-21T19:52:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T19:52:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
         }
       ]
     },
@@ -2006,6 +2021,11 @@
         {
           "scheduled_at": "2026-12-20T19:52:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-23T21:47:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -2484,6 +2504,11 @@
         {
           "scheduled_at": "2026-12-13T19:52:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-24T21:47:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -3395,7 +3420,8 @@
         {
           "scheduled_at": "2026-09-16T19:52:00+09:00",
           "registered_at": "2026-09-14",
-          "views": null
+          "views": 23,
+          "posted_at": "2026-12-18T10:59:04.25+00:00"
         },
         {
           "scheduled_at": "2026-10-20T11:08:00+09:00",
@@ -3410,6 +3436,11 @@
         {
           "scheduled_at": "2026-12-18T19:52:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T11:08:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -3655,6 +3686,11 @@
         {
           "scheduled_at": "2026-12-19T14:42:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T14:42:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
@@ -5728,6 +5764,66 @@
         {
           "scheduled_at": "2026-12-22T19:52:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        }
+      ]
+    },
+    "fookid_bebf4599fe": {
+      "text": "別れた後に「元カノがまだ自分のことを好きでいてくれる」とどこかで信じています。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T14:42:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_57de5fdaf2": {
+      "text": "復縁できるかどうかは、別れた理由では決まらないです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T16:33:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_909cc8b5b9": {
+      "text": "プライドが高い男性ほど別れを1人で決めちゃって「もう決まったことだから」って言うんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-23T19:52:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_249d4936c5": {
+      "text": "知らない女性多いけど、男は元カノに未練がある時ほど「連絡しない」を選ぶんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-25T16:33:00+09:00",
+          "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0db61eabee": {
+      "text": "実は、男の8割は別れて1ヶ月後に揺らぐんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-21",
+      "history": [
+        {
+          "scheduled_at": "2026-12-25T19:52:00+09:00",
+          "registered_at": "2026-12-21",
           "views": null
         }
       ]
