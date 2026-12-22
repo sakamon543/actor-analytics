@@ -22971,7 +22971,8 @@
       "collected_at": "2026-09-08",
       "used_by": {
         "かれん": "2026-12-21"
-      }
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_bd7c7ce9af",
@@ -23127,7 +23128,8 @@
       "collected_at": "2026-09-25",
       "used_by": {
         "かれん": "2026-12-21"
-      }
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_35763ed2c6",
@@ -23244,7 +23246,8 @@
       "collected_at": "2026-09-09",
       "used_by": {
         "かれん": "2026-12-21"
-      }
+      },
+      "results": {}
     },
     {
       "pool_id": "hp_47f5cc8cfc",
@@ -28806,8 +28809,8 @@
       },
       "results": {
         "ヒロ": {
-          "views": 10,
-          "at": "2026-12-21"
+          "views": 14,
+          "at": "2026-12-22"
         }
       }
     },
@@ -28918,7 +28921,12 @@
       "used_by": {
         "ヒロ": "2026-12-19"
       },
-      "results": {}
+      "results": {
+        "ヒロ": {
+          "views": 3,
+          "at": "2026-12-22"
+        }
+      }
     },
     {
       "pool_id": "hp_dd8decdf6f",
@@ -29548,7 +29556,10 @@
       "likes": 8,
       "source": "https://x.com/8_ludr7/status/2093511199979688040",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-09-06"
+      "collected_at": "2026-09-06",
+      "used_by": {
+        "ヒロ": "2026-12-22"
+      }
     },
     {
       "pool_id": "hp_e80cd8e3a7",
@@ -29566,7 +29577,10 @@
       "likes": 24,
       "source": "https://x.com/8_ludr7/status/2063258607966199937",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-08-19"
+      "collected_at": "2026-08-19",
+      "used_by": {
+        "ヒロ": "2026-12-22"
+      }
     },
     {
       "pool_id": "hp_b4a417c2bb",
@@ -29712,7 +29726,10 @@
       "likes": 15,
       "source": "https://x.com/8_ludr7/status/2100036949440397378",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-09-21"
+      "collected_at": "2026-09-21",
+      "used_by": {
+        "ヒロ": "2026-12-22"
+      }
     },
     {
       "pool_id": "hp_5e85bfd710",
@@ -29730,7 +29747,10 @@
       "likes": 24,
       "source": "https://x.com/8_ludr7/status/2062362673212428696",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-08-19"
+      "collected_at": "2026-08-19",
+      "used_by": {
+        "ヒロ": "2026-12-22"
+      }
     },
     {
       "pool_id": "hp_badc309764",
@@ -29748,7 +29768,10 @@
       "likes": 17,
       "source": "https://x.com/Kei_zoon/status/2104729488554856515",
       "source_handle": "kei_zoon",
-      "collected_at": "2026-10-01"
+      "collected_at": "2026-10-01",
+      "used_by": {
+        "ヒロ": "2026-12-22"
+      }
     },
     {
       "pool_id": "hp_7187bb9c2f",
@@ -29953,7 +29976,10 @@
       "likes": 25,
       "source": "https://x.com/8_ludr7/status/2055400830774436076",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-08-19"
+      "collected_at": "2026-08-19",
+      "used_by": {
+        "ヒロ": "2026-12-22"
+      }
     },
     {
       "pool_id": "hp_b9d33a87dc",
@@ -29971,7 +29997,10 @@
       "likes": 21,
       "source": "https://x.com/8_ludr7/status/2090786748766822694",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-09-06"
+      "collected_at": "2026-09-06",
+      "used_by": {
+        "ヒロ": "2026-12-22"
+      }
     },
     {
       "pool_id": "hp_8600c93026",
@@ -30017,7 +30046,10 @@
       "likes": 27,
       "source": "https://x.com/8_ludr7/status/2074666051569402190",
       "source_handle": "8_ludr7",
-      "collected_at": "2026-08-19"
+      "collected_at": "2026-08-19",
+      "used_by": {
+        "ヒロ": "2026-12-22"
+      }
     },
     {
       "pool_id": "hp_d58ca31bc4",
@@ -31112,5 +31144,5 @@
       "collected_at": "2026-09-14"
     }
   ],
-  "updated_at": "2026-12-21T10:02:58.778005+09:00"
+  "updated_at": "2026-12-22T09:04:52.140737+09:00"
 }
