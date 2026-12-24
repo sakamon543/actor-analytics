@@ -2731,6 +2731,11 @@
           "scheduled_at": "2026-12-24T14:42:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -2742,6 +2747,11 @@
         {
           "scheduled_at": "2026-08-20T16:33:00+09:00",
           "registered_at": "2026-08-19",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2774,6 +2784,11 @@
         {
           "scheduled_at": "2026-12-11T16:33:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T16:33:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2821,6 +2836,11 @@
           "scheduled_at": "2026-11-24T21:47:00+09:00",
           "registered_at": "2026-11-22",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T19:52:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -2852,6 +2872,11 @@
         {
           "scheduled_at": "2026-12-11T21:47:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T11:08:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2910,6 +2935,11 @@
         {
           "scheduled_at": "2026-11-23T21:47:00+09:00",
           "registered_at": "2026-11-22",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T14:42:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -5824,6 +5854,78 @@
         {
           "scheduled_at": "2026-12-24T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_dfb3835ce4": {
+      "text": "職場の年下後輩を好きになった人へ。バレたらどうしよう、という不安で動けないなら、この数字を見てください。職場恋愛を隠して付き合ってる人は83.7%",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-25T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_440030f4ab": {
+      "text": "職場の飲み会で彼の隣をキープして話し続けるのは、いちばんの逆効果です",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5f2804c012": {
+      "text": "年下男性が年上に求めてるのは、若く見えることじゃなくて一緒にいて肩の力が抜けることです",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_09a05132f7": {
+      "text": "「年下は年上を女として見ない」はウソです",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_96a24f273f": {
+      "text": "職場恋愛を隠して付き合ってる人は83.7%です。バレる前提で止まってるなら、先にこの数字を見てください",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T16:33:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d84c902231": {
+      "text": "結局、年下後輩が動き出すのって『先輩が自分から年齢の話をしなくなった瞬間』なんです",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]

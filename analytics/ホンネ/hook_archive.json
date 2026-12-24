@@ -230,6 +230,11 @@
           "scheduled_at": "2026-12-23T21:47:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -542,6 +547,11 @@
         {
           "scheduled_at": "2026-12-23T11:08:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T14:42:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -1121,6 +1131,11 @@
         {
           "scheduled_at": "2026-12-22T14:42:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T14:42:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2148,6 +2163,11 @@
           "scheduled_at": "2026-12-24T14:42:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T19:52:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -2474,6 +2494,11 @@
         {
           "scheduled_at": "2026-12-23T14:42:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T21:47:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2917,6 +2942,11 @@
         {
           "scheduled_at": "2026-12-19T16:33:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -4167,6 +4197,11 @@
         {
           "scheduled_at": "2026-12-22T16:33:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T16:33:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -6304,6 +6339,11 @@
           "scheduled_at": "2026-08-31T14:42:00+09:00",
           "registered_at": "2026-08-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -6429,6 +6469,11 @@
         {
           "scheduled_at": "2026-09-06T19:52:00+09:00",
           "registered_at": "2026-09-03",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T11:08:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -7998,7 +8043,7 @@
         {
           "scheduled_at": "2026-12-19T21:47:00+09:00",
           "registered_at": "2026-12-18",
-          "views": 52,
+          "views": 55,
           "posted_at": "2026-12-19T12:51:27.279+00:00"
         }
       ]
@@ -8071,6 +8116,42 @@
         {
           "scheduled_at": "2026-12-24T16:33:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7e32a0fcd2": {
+      "text": "男の業務連絡だけのLINEは、年上女性に興味ないサインじゃない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_85a39543fc": {
+      "text": "男性って気になる年上ほど無口になるからね",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T16:33:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0f5362282b": {
+      "text": "男の本音を言うと、職場で丁寧に接してくる年上は意識しない",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]

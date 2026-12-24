@@ -649,6 +649,11 @@
           "scheduled_at": "2026-10-16T19:52:00+09:00",
           "registered_at": "2026-10-14",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -885,6 +890,11 @@
         {
           "scheduled_at": "2026-11-27T16:33:00+09:00",
           "registered_at": "2026-11-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T14:42:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -1752,6 +1762,11 @@
           "scheduled_at": "2026-10-16T11:08:00+09:00",
           "registered_at": "2026-10-14",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -2236,6 +2251,11 @@
           "scheduled_at": "2026-12-23T19:52:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -2450,6 +2470,11 @@
         {
           "scheduled_at": "2026-12-24T11:08:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T11:08:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -4050,6 +4075,11 @@
         {
           "scheduled_at": "2026-10-16T21:47:00+09:00",
           "registered_at": "2026-10-14",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -5866,6 +5896,11 @@
           "scheduled_at": "2026-10-15T21:47:00+09:00",
           "registered_at": "2026-10-14",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T19:52:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -6432,6 +6467,11 @@
         {
           "scheduled_at": "2026-12-22T14:42:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T16:33:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -8281,7 +8321,8 @@
         {
           "scheduled_at": "2026-11-21T14:42:00+09:00",
           "registered_at": "2026-11-18",
-          "views": null
+          "views": 266,
+          "posted_at": "2026-12-21T07:36:56.183+00:00"
         },
         {
           "scheduled_at": "2026-12-21T16:33:00+09:00",
@@ -8511,6 +8552,11 @@
           "registered_at": "2026-12-03",
           "views": 25,
           "posted_at": "2026-12-05T05:47:29.732+00:00"
+        },
+        {
+          "scheduled_at": "2026-12-26T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -8732,7 +8778,8 @@
         {
           "scheduled_at": "2026-12-22T19:52:00+09:00",
           "registered_at": "2026-12-21",
-          "views": null
+          "views": 12,
+          "posted_at": "2026-12-22T10:57:04.033+00:00"
         }
       ]
     },
@@ -8756,6 +8803,42 @@
         {
           "scheduled_at": "2026-12-24T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5c72a93ec6": {
+      "text": "元彼が「完全脈なし」のときって、マジでわかりやすいです。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-25T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_539e074fe1": {
+      "text": "男が未練ゼロのときって、びっくりするくらいはっきり出るのよ。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T16:33:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9f38b49bb7": {
+      "text": "プライドが高い元彼ほど、心の中では戻りたいって思ってる",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]

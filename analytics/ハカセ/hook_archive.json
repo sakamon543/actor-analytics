@@ -105,6 +105,11 @@
           "scheduled_at": "2026-12-23T21:47:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -313,6 +318,11 @@
         {
           "scheduled_at": "2026-11-16T21:47:00+09:00",
           "registered_at": "2026-11-13",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T14:42:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -601,6 +611,11 @@
         {
           "scheduled_at": "2026-12-23T11:08:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T11:08:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -1036,6 +1051,11 @@
         {
           "scheduled_at": "2026-12-20T14:42:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T21:47:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -1564,6 +1584,11 @@
           "scheduled_at": "2026-12-22T16:33:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T19:52:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -1818,6 +1843,11 @@
         {
           "scheduled_at": "2026-12-23T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T14:42:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2076,6 +2106,11 @@
         {
           "scheduled_at": "2026-12-22T21:47:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2350,6 +2385,11 @@
           "scheduled_at": "2026-12-13T11:08:00+09:00",
           "registered_at": "2026-12-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -2509,6 +2549,11 @@
         {
           "scheduled_at": "2026-12-24T14:42:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -4489,6 +4534,11 @@
         {
           "scheduled_at": "2026-12-22T14:42:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T16:33:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -7671,6 +7721,11 @@
           "scheduled_at": "2026-12-24T11:08:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -8244,6 +8299,18 @@
         {
           "scheduled_at": "2026-12-24T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d6e4623a1c": {
+      "text": "「彼を変えれば復縁できる」って思想、俺が聞いてきた元彼たちだと完全に逆なんだよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T16:33:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]

@@ -909,6 +909,11 @@
           "scheduled_at": "2026-12-22T21:47:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -942,6 +947,11 @@
         {
           "scheduled_at": "2026-10-03T19:52:00+09:00",
           "registered_at": "2026-09-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -1234,6 +1244,11 @@
         {
           "scheduled_at": "2026-12-22T16:33:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T16:33:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -3253,6 +3268,11 @@
         {
           "scheduled_at": "2026-12-21T11:08:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T14:42:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -6033,6 +6053,102 @@
         {
           "scheduled_at": "2026-12-24T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_dde41e310b": {
+      "text": "回避型の元彼って、感情が限界まで膨らむと逃げることでしか落ち着けないんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-25T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c11967e306": {
+      "text": "回避型の男って『別れ』を選んだことを、必ずと言っていいほど後悔するんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-25T19:52:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d1a2580fbb": {
+      "text": "『友達からやり直すのが安全』は嘘で、男は好きだった相手と簡単に友達には戻れないよ。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d018c1002f": {
+      "text": "回避型の男って好きな気持ちが強くなるほど、自分から壊しちゃうんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2d6e36d18a": {
+      "text": "男にとって『一途に尽くしてくれた元カノ』って、ガチで特別だし忘れられない存在なんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_fae0a2f4d2": {
+      "text": "復縁って難しいイメージあるけど、実際のところ、",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0e0e45e33d": {
+      "text": "『もう復縁は無理かもしれない』って思っても諦めきれないのって、",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T16:33:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6c3e7b7003": {
+      "text": "私の経験上、復縁できたのは『外見を磨いた女性』でも『内面を磨いた女性』でもなくて『重いまま彼に合わせるのをやめた女性』",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]

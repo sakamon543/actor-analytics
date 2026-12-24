@@ -507,6 +507,16 @@
           "scheduled_at": "2026-12-23T19:52:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -780,6 +790,11 @@
         {
           "scheduled_at": "2026-12-22T21:47:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -1149,6 +1164,16 @@
         {
           "scheduled_at": "2026-12-22T16:33:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T16:33:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2331,6 +2356,11 @@
         {
           "scheduled_at": "2026-12-22T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-25T21:47:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -4494,6 +4524,11 @@
           "scheduled_at": "2026-12-08T11:08:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T16:33:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -5265,6 +5300,12 @@
         {
           "scheduled_at": "2026-12-23T14:42:00+09:00",
           "registered_at": "2026-12-21",
+          "views": 86,
+          "posted_at": "2026-12-18T12:54:48.767+00:00"
+        },
+        {
+          "scheduled_at": "2026-12-26T11:08:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -5325,6 +5366,54 @@
         {
           "scheduled_at": "2026-12-24T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_edb17f30aa": {
+      "text": "「好かれる努力をすれば残れる」はウソ",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T19:52:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1eeb12c9c1": {
+      "text": "「また会おうね」は、もう会わないと決めた日の夜にも送ってます。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ec7166efc5": {
+      "text": "嫌なところが一個もなかった子から先に消えてます。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c54bd2a19a": {
+      "text": "男の「予定見ておくね」は、嫌われたサインじゃない",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T14:42:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]

@@ -1287,6 +1287,11 @@
           "scheduled_at": "2026-12-24T14:42:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -1756,6 +1761,11 @@
           "scheduled_at": "2026-12-24T19:52:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
         }
       ]
     },
@@ -1846,7 +1856,8 @@
         {
           "scheduled_at": "2026-08-16T19:52:00+09:00",
           "registered_at": "2026-08-15",
-          "views": null
+          "views": 21,
+          "posted_at": "2026-12-23T12:52:35.531+00:00"
         },
         {
           "scheduled_at": "2026-08-21T14:42:00+09:00",
@@ -2026,6 +2037,11 @@
         {
           "scheduled_at": "2026-12-23T21:47:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T16:33:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -2423,6 +2439,11 @@
         {
           "scheduled_at": "2026-12-22T11:08:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-27T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -3826,6 +3847,11 @@
         {
           "scheduled_at": "2026-11-28T16:33:00+09:00",
           "registered_at": "2026-11-22",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T16:33:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
@@ -5764,7 +5790,8 @@
         {
           "scheduled_at": "2026-12-22T19:52:00+09:00",
           "registered_at": "2026-12-18",
-          "views": null
+          "views": 22,
+          "posted_at": "2026-12-22T10:56:29.897+00:00"
         }
       ]
     },
@@ -5824,6 +5851,90 @@
         {
           "scheduled_at": "2026-12-25T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f21dbe5ca8": {
+      "text": "復縁を頑張ってた身としては、元彼にこれ思われるのほんとに怖すぎるでも私も別れてから返信ない",
+      "structure_label": "当事者共感型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c8f52dbb5d": {
+      "text": "彼は彼で連絡できなかったってこと。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T19:52:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d5aeeef622": {
+      "text": "冷却期間を3ヶ月置くのが正解だと思ってるなら、一回手を止めた方がいい。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_43efd6715c": {
+      "text": "別れてから未読無視→3ヶ月で復縁できた経験から言えるのは、",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T14:42:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b1923a761a": {
+      "text": "元彼のブロックは『気持ちがない証拠』じゃない",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T21:47:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8cd781cd68": {
+      "text": "ジワジワと感情が動いていた。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T11:08:00+09:00",
+          "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_fa5097d1b3": {
+      "text": "3ヶ月ぐらい連絡が取れない状態から復縁して思うけど、",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-24",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T19:52:00+09:00",
+          "registered_at": "2026-12-24",
           "views": null
         }
       ]
