@@ -577,6 +577,11 @@
           "scheduled_at": "2026-12-22T19:52:00+09:00",
           "registered_at": "2026-12-19",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T19:52:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
         }
       ]
     },
@@ -5999,6 +6004,11 @@
           "scheduled_at": "2026-12-24T21:47:00+09:00",
           "registered_at": "2026-12-22",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-26T16:33:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
         }
       ]
     },
@@ -6304,6 +6314,114 @@
         {
           "scheduled_at": "2026-12-25T19:52:00+09:00",
           "registered_at": "2026-12-22",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2023397436": {
+      "text": "元彼とたまにLINEが続いてるのに進展しないんですよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T19:52:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
+        }
+      ]
+    },
+    "fookid_720915d61f": {
+      "text": "回避型の男は本気で引きずってるからLINEを無視してることがある。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-26T21:47:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9546102b82": {
+      "text": "ぶっちゃけ、振った男の「せいせいした」は信用しなくていいです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T11:08:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
+        }
+      ]
+    },
+    "fookid_43bbf89881": {
+      "text": "復縁婚した男友達が『1回別れてよかった』って言ってた。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T14:42:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0723587b8a": {
+      "text": "別れ際に元彼からめちゃくちゃ冷たくされた女性ほど『あんな終わり方だったからもう無理』って決めつけてる。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T19:52:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
+        }
+      ]
+    },
+    "fookid_baa89f58df": {
+      "text": "本当に好きな人にほど回避型は「中途半端な愛情では傷つける」と思って身を引こうとします。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-27T21:47:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
+        }
+      ]
+    },
+    "fookid_50f96b8d3a": {
+      "text": "振った側だった僕が一番焦ったのって、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T11:08:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a28a70d2d8": {
+      "text": "一度離れても『記憶に残り続ける女性』なら元彼の頭から消えることはない。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T14:42:00+09:00",
+          "registered_at": "2026-12-25",
+          "views": null
+        }
+      ]
+    },
+    "fookid_70007718ed": {
+      "text": "男って「連絡がない＝忘れられた」じゃなく、",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-25",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T16:33:00+09:00",
+          "registered_at": "2026-12-25",
           "views": null
         }
       ]
