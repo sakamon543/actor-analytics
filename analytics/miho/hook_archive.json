@@ -468,6 +468,11 @@
           "scheduled_at": "2026-12-27T14:42:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T16:33:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -1645,6 +1650,11 @@
           "scheduled_at": "2026-12-25T14:42:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T11:08:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -2605,6 +2615,11 @@
         {
           "scheduled_at": "2026-12-21T21:47:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -3780,6 +3795,11 @@
           "scheduled_at": "2026-12-28T11:08:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T19:52:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -4040,6 +4060,11 @@
         {
           "scheduled_at": "2026-12-27T19:52:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T21:47:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -5710,6 +5735,11 @@
           "scheduled_at": "2026-12-03T16:33:00+09:00",
           "registered_at": "2026-11-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T21:47:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -5753,6 +5783,11 @@
         {
           "scheduled_at": "2026-12-29T11:08:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T11:08:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -6060,7 +6095,8 @@
         {
           "scheduled_at": "2026-12-21T14:42:00+09:00",
           "registered_at": "2026-12-18",
-          "views": null
+          "views": 11,
+          "posted_at": "2026-12-21T05:46:15.09+00:00"
         },
         {
           "scheduled_at": "2026-12-25T11:08:00+09:00",
@@ -6077,7 +6113,8 @@
         {
           "scheduled_at": "2026-12-21T19:52:00+09:00",
           "registered_at": "2026-12-18",
-          "views": null
+          "views": 15,
+          "posted_at": "2026-12-24T05:46:36.665+00:00"
         },
         {
           "scheduled_at": "2026-12-24T14:42:00+09:00",
@@ -6166,7 +6203,8 @@
         {
           "scheduled_at": "2026-12-26T16:33:00+09:00",
           "registered_at": "2026-12-21",
-          "views": null
+          "views": 1,
+          "posted_at": "2026-12-26T07:37:08.464+00:00"
         }
       ]
     },
@@ -6238,6 +6276,66 @@
         {
           "scheduled_at": "2026-12-29T16:33:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_53dfd91637": {
+      "text": "別れたら相談できる相手も居なくなるし、",
+      "structure_label": "共感接続型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_71a59046c2": {
+      "text": "私が復縁できた一番の理由って『元彼のこと誰よりも愛してた』こと。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T19:52:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9a8654d298": {
+      "text": "「復縁はない」って言われた人に伝えたいんだけど、それ普通に覆ります。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-31T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0541e43b8a": {
+      "text": "復縁婚した友達が「無理に忘れようとするほど後悔するよ」って言ってくれて、",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_df0950a9a0": {
+      "text": "復縁して分かったんだけど、「未練が残るのは男」って話は本当",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T16:33:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]

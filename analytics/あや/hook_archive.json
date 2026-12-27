@@ -678,6 +678,11 @@
           "scheduled_at": "2026-10-22T11:08:00+09:00",
           "registered_at": "2026-10-20",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -1249,6 +1254,11 @@
         {
           "scheduled_at": "2026-12-25T16:33:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T14:42:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -3196,6 +3206,11 @@
         {
           "scheduled_at": "2026-12-23T14:42:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T21:47:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -6149,6 +6164,114 @@
         {
           "scheduled_at": "2026-12-27T19:52:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_91cd7928ac": {
+      "text": "本気になった相手ほど、回避型の男は『応えられなかったらどうしよう』って怖くなって自爆的に離れるんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T16:33:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7133e5de5e": {
+      "text": "既読無視されてた私が復縁して思うのは、回避型って重いほど愛してくれた人に戻るんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T19:52:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8fc09e91ae": {
+      "text": "元彼からの返信が来るまでの時間、どんどん長くなってない？",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-29T11:08:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e22aeeeee0": {
+      "text": "回避型が逃げてる間の心理って『開放感は一瞬だけど、そのあと後悔がずっと残る』だったりする。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-29T19:52:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2615de0232": {
+      "text": "男にとって『重いくらい一途だった元カノ』はガチで特別だし忘れられないんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-29T21:47:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5b9ba1fd57": {
+      "text": "『友達からやり直すのが安全』って言われてるけど、回避型相手だとこれが一番遠回りだよ。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T11:08:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_13fc13353f": {
+      "text": "振った男が一番厄介なのって『自分で別れを選んだ以上、簡単に撤回できない』ってとこなんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6438023c68": {
+      "text": "回避型ってほんと正直で、相手の気持ちが見えてるうちは放置するのに『気持ちが離れた』と察した瞬間に焦り出すんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T16:33:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e2988ef6f2": {
+      "text": "正直、『男が冷却期間中に元カノを忘れる』は100%ありえないんだよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]

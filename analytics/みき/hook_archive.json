@@ -2736,6 +2736,21 @@
           "scheduled_at": "2026-12-25T14:42:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T11:08:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T16:33:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -2789,6 +2804,16 @@
         {
           "scheduled_at": "2026-12-25T16:33:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T16:33:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T11:08:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -2877,6 +2902,11 @@
         {
           "scheduled_at": "2026-12-26T11:08:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -5926,6 +5956,78 @@
         {
           "scheduled_at": "2026-12-27T19:52:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_54e49c88c4": {
+      "text": "職場の年下後輩を好きになった人へ。バレたらどうしよう、という不安で動けないなら、職場恋愛を隠して付き合ってる人は83.7%です",
+      "structure_label": "反転希望型（数字）",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T19:52:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e345db68e1": {
+      "text": "年下の後輩は、「年上だから恋愛対象外」とは思っていない",
+      "structure_label": "命題型（男性心理断言）",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T21:47:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_341067a5de": {
+      "text": "好きな人ほど自分から誘うべき、って思ってませんか。年下の後輩相手だと、「自分から誘わない」方がうまくいきます",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-29T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c3dc6eaa3f": {
+      "text": "後輩の「先輩」呼びは、女として見てないサインじゃないです",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-29T21:47:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e8e60bd288": {
+      "text": "職場恋愛を隠したまま付き合ってる人は83.7%です。バレたら終わりだと思って動けずにいる人へ",
+      "structure_label": "反転希望型（数字）",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_377c810f49": {
+      "text": "年下男性が年上に求めてるのは、若さじゃなくて一緒にいて肩の力が抜ける安心感です",
+      "structure_label": "命題型（対比断言）",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]

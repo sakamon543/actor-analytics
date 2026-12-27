@@ -268,6 +268,11 @@
           "scheduled_at": "2026-12-20T21:47:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T11:08:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -616,6 +621,11 @@
         {
           "scheduled_at": "2026-12-26T11:08:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -1056,6 +1066,11 @@
         {
           "scheduled_at": "2026-12-25T21:47:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T14:42:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -1589,6 +1604,11 @@
           "scheduled_at": "2026-12-25T19:52:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T19:52:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -1848,6 +1868,11 @@
         {
           "scheduled_at": "2026-12-26T14:42:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T11:08:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -2111,6 +2136,11 @@
         {
           "scheduled_at": "2026-12-26T19:52:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T21:47:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -2390,6 +2420,11 @@
           "scheduled_at": "2026-12-26T21:47:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T21:47:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -2555,6 +2590,11 @@
           "scheduled_at": "2026-12-27T19:52:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -2666,6 +2706,11 @@
         {
           "scheduled_at": "2026-12-07T21:47:00+09:00",
           "registered_at": "2026-12-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T16:33:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -4539,6 +4584,11 @@
         {
           "scheduled_at": "2026-12-25T16:33:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T16:33:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -7726,6 +7776,11 @@
           "scheduled_at": "2026-12-25T14:42:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -8311,6 +8366,18 @@
         {
           "scheduled_at": "2026-12-27T16:33:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_78be5856ba": {
+      "text": "男が後悔して迫った復縁は、結婚率も溺愛率も高いんだよね。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]

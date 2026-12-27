@@ -1075,6 +1075,11 @@
           "scheduled_at": "2026-12-24T11:08:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T21:47:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -1291,6 +1296,11 @@
         {
           "scheduled_at": "2026-12-26T21:47:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T11:08:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -1766,6 +1776,11 @@
           "scheduled_at": "2026-12-28T14:42:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -1862,7 +1877,8 @@
         {
           "scheduled_at": "2026-08-21T14:42:00+09:00",
           "registered_at": "2026-08-18",
-          "views": null
+          "views": 24,
+          "posted_at": "2026-12-23T12:52:35.531+00:00"
         },
         {
           "scheduled_at": "2026-08-24T16:33:00+09:00",
@@ -2042,6 +2058,11 @@
         {
           "scheduled_at": "2026-12-26T16:33:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T16:33:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -2444,6 +2465,11 @@
         {
           "scheduled_at": "2026-12-27T19:52:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -4694,6 +4720,11 @@
           "scheduled_at": "2026-11-07T16:33:00+09:00",
           "registered_at": "2026-11-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T21:47:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -5790,7 +5821,7 @@
         {
           "scheduled_at": "2026-12-22T19:52:00+09:00",
           "registered_at": "2026-12-18",
-          "views": 22,
+          "views": 23,
           "posted_at": "2026-12-22T10:56:29.897+00:00"
         }
       ]
@@ -5935,6 +5966,78 @@
         {
           "scheduled_at": "2026-12-28T19:52:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4bc8f268e9": {
+      "text": "一方的に別れを告げた男性ってほぼ100%後から別れたことを後悔するよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-29T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_73cd4f9480": {
+      "text": "元彼の冷たい態度に振り回されない子って実はメンタルが強いからじゃないんよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-29T19:52:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3d1606cf25": {
+      "text": "「仕事が忙しくて恋愛する余裕がない」は、全部が別れの言い訳とは限りません。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a11f211138": {
+      "text": "何年も付き合ってたのに、びっくりするくらいあっさり別れを告げられた人へ。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-31T11:08:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b2138fe9bd": {
+      "text": "復縁を頑張ってた身としては、元彼にこれ思われるのほんとに怖すぎる😂",
+      "structure_label": "落差ストーリー型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-31T16:33:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_259b653730": {
+      "text": "元彼の沈黙は『もう気持ちがない証拠』じゃないんだよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-31T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]

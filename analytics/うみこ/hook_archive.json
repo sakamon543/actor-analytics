@@ -1288,6 +1288,11 @@
           "scheduled_at": "2026-07-01T22:48:00+09:00",
           "registered_at": "2026-06-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T16:33:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -1766,6 +1771,11 @@
         {
           "scheduled_at": "2026-12-25T21:47:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T21:47:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -2475,6 +2485,11 @@
         {
           "scheduled_at": "2026-12-27T11:08:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T14:42:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -4080,6 +4095,11 @@
         {
           "scheduled_at": "2026-12-26T19:52:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T11:08:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -5901,6 +5921,11 @@
           "scheduled_at": "2026-12-25T19:52:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T16:33:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -6472,6 +6497,11 @@
         {
           "scheduled_at": "2026-12-25T16:33:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-28T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -7695,6 +7725,11 @@
           "scheduled_at": "2026-11-04T19:52:00+09:00",
           "registered_at": "2026-11-01",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-30T19:52:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
         }
       ]
     },
@@ -7857,6 +7892,11 @@
         {
           "scheduled_at": "2026-12-17T19:52:00+09:00",
           "registered_at": "2026-12-15",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-29T19:52:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
@@ -8839,6 +8879,54 @@
         {
           "scheduled_at": "2026-12-27T19:52:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        }
+      ]
+    },
+    "fookid_88250f3ec9": {
+      "text": "男って本当にバカだから「元カノに愛されてたこと」に気づくのが遅すぎるんですよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-28T14:42:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0fa7b70437": {
+      "text": "『追われる女』と『戻ってこられる女』は、全くの別モノなのよ。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-29T21:47:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b2bc2e2d33": {
+      "text": "追うのをやめた女から戻ってくる。マジでこれ。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T11:08:00+09:00",
+          "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a15458b145": {
+      "text": "別れてすぐ新しい彼女ができた元彼、あれ『あなたが過去になった』んじゃなくて元カノを処理しきれてないだけ。うちが見てきた限り、そういう新彼女とは早めに別れる↓",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-27",
+      "history": [
+        {
+          "scheduled_at": "2026-12-30T14:42:00+09:00",
+          "registered_at": "2026-12-27",
           "views": null
         }
       ]
