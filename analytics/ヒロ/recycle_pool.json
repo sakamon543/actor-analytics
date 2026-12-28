@@ -367,8 +367,8 @@
       "first_seen_views": 2204,
       "first_seen_at": "2026-09-24T07:36:43.751+00:00",
       "status": "used",
-      "used_count": 2,
-      "last_used_at": "2026-11-25T09:05:19.785771+09:00",
+      "used_count": 3,
+      "last_used_at": "2026-12-28T09:04:59.309611+09:00",
       "sales_followed": true
     },
     "rcyc_70af28509d": {
@@ -481,8 +481,8 @@
       "first_seen_views": 3264,
       "first_seen_at": "2026-11-22T12:54:19.211+00:00",
       "status": "used",
-      "used_count": 1,
-      "last_used_at": "2026-11-25T09:05:19.785771+09:00",
+      "used_count": 2,
+      "last_used_at": "2026-12-28T09:04:59.309611+09:00",
       "sales_followed": true
     },
     "rcyc_6c5a86fa9c": {
@@ -497,5 +497,5 @@
       "sales_followed": true
     }
   },
-  "updated_at": "2026-12-25T09:04:40.826402+09:00"
+  "updated_at": "2026-12-28T09:04:59.309611+09:00"
 }
