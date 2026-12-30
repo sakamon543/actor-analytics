@@ -235,6 +235,11 @@
           "scheduled_at": "2026-12-26T11:08:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -557,6 +562,11 @@
         {
           "scheduled_at": "2026-12-30T11:08:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T21:47:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -1147,6 +1157,11 @@
           "scheduled_at": "2026-12-28T14:42:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -1466,6 +1481,11 @@
         {
           "scheduled_at": "2026-12-28T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T14:42:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -2188,6 +2208,11 @@
           "scheduled_at": "2026-12-29T14:42:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2524,6 +2549,11 @@
         {
           "scheduled_at": "2026-12-28T21:47:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -4237,6 +4267,11 @@
         {
           "scheduled_at": "2026-12-28T16:33:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T16:33:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -8248,6 +8283,66 @@
         {
           "scheduled_at": "2026-12-30T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7ca620d0da": {
+      "text": "実は、年下の男性が本気になる確率は同年代より年上相手の方が高い。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T21:47:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_b1cc2259b5": {
+      "text": "彼に『今日は返信遅いな』って思わせる構造、男目線で言うとシンプルなんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4edbfa2fbb": {
+      "text": "男の業務連絡だけの返信は、年上女性に興味ないサインじゃない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_c706bd1698": {
+      "text": "男は『一度意識した年上の女性』と簡単にただの同僚には戻れない",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_ea6ab460eb": {
+      "text": "男の本音を言うと、追われてる間は年上の女性を意識しない",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]

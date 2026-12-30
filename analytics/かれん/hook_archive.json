@@ -1080,6 +1080,11 @@
           "scheduled_at": "2026-12-29T21:47:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -1301,6 +1306,11 @@
         {
           "scheduled_at": "2026-12-30T11:08:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -1781,6 +1791,11 @@
           "scheduled_at": "2026-12-31T14:42:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2063,6 +2078,11 @@
         {
           "scheduled_at": "2026-12-29T16:33:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T21:47:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -2470,6 +2490,11 @@
         {
           "scheduled_at": "2026-12-30T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T11:08:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -4379,6 +4404,11 @@
           "scheduled_at": "2026-10-26T14:42:00+09:00",
           "registered_at": "2026-10-17",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -6038,6 +6068,78 @@
         {
           "scheduled_at": "2026-12-31T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6ca605deab": {
+      "text": "復縁経験者としては、復縁したい気持ちがあるなら期限を決めて動いてみた方が絶対にいいと思う。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_24b32b5bf8": {
+      "text": "元彼の言う「嫌いになったわけじゃない」ってほんとズルいよね🥲でもこれを言う男性ほど気持ちは",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5b48184b95": {
+      "text": "これ本当で、冷たさって無関心じゃなく『処理しきれてない』サインなんですよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a3adda5bbc": {
+      "text": "男って別れた後に吹っ切れるのが早く見えることあると思うけど、それは平静を装ってるだけで内心は喪失感で一杯です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T21:47:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a441db3f40": {
+      "text": "復縁して数年経った今だから言えるんですが、男というのは一度離れないと、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-03T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3ff4226efb": {
+      "text": "これのコメントや引用を見ると「復縁なんて何のために？",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-03T16:33:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]

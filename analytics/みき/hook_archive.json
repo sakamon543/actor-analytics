@@ -926,6 +926,11 @@
           "scheduled_at": "2026-12-07T14:42:00+09:00",
           "registered_at": "2026-12-04",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2112,6 +2117,11 @@
           "scheduled_at": "2026-12-22T16:33:00+09:00",
           "registered_at": "2026-12-21",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2288,6 +2298,11 @@
         {
           "scheduled_at": "2026-12-22T19:52:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T21:47:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -2548,6 +2563,11 @@
         {
           "scheduled_at": "2026-12-22T21:47:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T16:33:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -4117,6 +4137,11 @@
         {
           "scheduled_at": "2026-12-19T21:47:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T11:08:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -6028,6 +6053,90 @@
         {
           "scheduled_at": "2026-12-30T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_80f529407a": {
+      "text": "後輩から「彼氏いないんですか？」って聞かれて「いないですよー」で終わらせてない？あれ雑談じゃなくて、「先輩は恋愛対象じゃないですよね？」の最終確認です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0cd5556cad": {
+      "text": "年下男性が年上に求めてるのは、若見えじゃなくて一緒にいて肩の力が抜ける安心感です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_0855c6599f": {
+      "text": "好きな人ほど自分から誘うべき、って思ってませんか。年下後輩相手だと、誘うのをやめた方が向こうから動き出します。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T21:47:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6c89990eb0": {
+      "text": "職場の飲み会で彼の隣を取りに行くの、大チャンスどころか逆効果です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_51ef1823bb": {
+      "text": "職場恋愛を隠して付き合ってる人は83.7%です。バレたらどうしようで動けないなら、この数字だけ見てください。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4ffbab3dd3": {
+      "text": "後輩の敬語は、あなたを女として見てない証拠じゃないです。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3ad1fbd64a": {
+      "text": "年下の男は、「話しやすい先輩＝恋愛対象外」とは思っていません。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]

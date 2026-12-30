@@ -473,6 +473,11 @@
           "scheduled_at": "2026-12-30T16:33:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2621,6 +2626,11 @@
           "scheduled_at": "2027-01-01T19:52:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -3800,6 +3810,11 @@
           "scheduled_at": "2026-12-31T19:52:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -4210,6 +4225,11 @@
         {
           "scheduled_at": "2026-12-13T14:42:00+09:00",
           "registered_at": "2026-12-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T11:08:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -4884,6 +4904,11 @@
         {
           "scheduled_at": "2026-11-14T19:52:00+09:00",
           "registered_at": "2026-11-07",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -5789,6 +5814,11 @@
           "scheduled_at": "2027-01-01T11:08:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -6336,6 +6366,78 @@
         {
           "scheduled_at": "2027-01-01T16:33:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e1fdc102ce": {
+      "text": "元彼の「別れたあとも友達でいよう」って、元カノを完全には手放せてない大きな証拠。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9e24ddc283": {
+      "text": "「未練ない」って言い切る男に限って、未練しかない。ほんとに。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T21:47:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_766f46e84f": {
+      "text": "復縁して知ったんだけど、好きな気持ちが残ってても男は普通に彼女を振るんだよね。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-03T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_6c61bdb023": {
+      "text": "ブロックは、拒絶の最終宣告ではありません。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-03T21:47:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e84c707ccd": {
+      "text": "私は先輩に「元恋人を嫌う必要はないよ。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-04T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_432302f37e": {
+      "text": "男が別れを決めるとき「冷めた」より圧倒的に多いのが『不安にさせてるのがつらい』です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-04T16:33:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]

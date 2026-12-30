@@ -1609,6 +1609,11 @@
           "scheduled_at": "2026-12-28T19:52:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -1873,6 +1878,11 @@
         {
           "scheduled_at": "2026-12-29T11:08:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T14:42:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -2141,6 +2151,11 @@
         {
           "scheduled_at": "2026-12-28T21:47:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T21:47:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -2425,6 +2440,11 @@
           "scheduled_at": "2026-12-29T21:47:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2595,6 +2615,11 @@
           "scheduled_at": "2026-12-30T14:42:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2711,6 +2736,11 @@
         {
           "scheduled_at": "2026-12-30T16:33:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -4589,6 +4619,11 @@
         {
           "scheduled_at": "2026-12-28T16:33:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T14:42:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -6904,6 +6939,11 @@
           "scheduled_at": "2026-12-21T16:33:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -7781,6 +7821,11 @@
           "scheduled_at": "2026-12-28T14:42:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -8378,6 +8423,42 @@
         {
           "scheduled_at": "2026-12-30T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_db9126efc3": {
+      "text": "復縁の正解は「3週間動かない」、これだけは例外なく効いた。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9fdb312310": {
+      "text": "復縁した元彼に「もし彼女から連絡が来てなかったら？」って聞いたら「自分から動くことは絶対なかった」って",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T21:47:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_65f32bf53e": {
+      "text": "男が復縁を決意する時、「未練」より圧倒的に動かすのが『失った実感』",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T14:42:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]

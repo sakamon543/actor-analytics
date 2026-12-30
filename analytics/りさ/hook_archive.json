@@ -437,6 +437,11 @@
           "scheduled_at": "2026-12-28T14:42:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -792,6 +797,11 @@
           "scheduled_at": "2026-12-29T19:52:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -1006,6 +1016,11 @@
           "scheduled_at": "2026-12-30T16:33:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -1126,6 +1141,11 @@
         {
           "scheduled_at": "2026-12-29T21:47:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -1660,6 +1680,11 @@
           "scheduled_at": "2026-12-28T21:47:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2090,6 +2115,16 @@
           "scheduled_at": "2026-12-30T11:08:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -2495,6 +2530,11 @@
         {
           "scheduled_at": "2026-12-29T14:42:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T21:47:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -3374,6 +3414,11 @@
         {
           "scheduled_at": "2026-12-28T16:33:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T21:47:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -4827,6 +4872,30 @@
         {
           "scheduled_at": "2026-12-30T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3e182fa1ab": {
+      "text": "年下男子が年上から距離を置くとき『重い』より圧倒的に多いのが『俺じゃ釣り合わない』です",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T11:08:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4606fd0a80": {
+      "text": "年下男子が「この人じゃなきゃ」って本気になる年上には、共通点があるんです。若さでも、完璧さでも、包容力でもない。むしろ逆で、「ちゃんと頼れる」ってこと。年下の目に映るのは、頼れるお姉さんじゃなくて、自分を必要としてくれる人です。弱音を飲み込んでるあなたほど、遠く見えてます。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]

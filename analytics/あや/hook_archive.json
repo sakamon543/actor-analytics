@@ -919,6 +919,11 @@
           "scheduled_at": "2026-12-25T21:47:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2026-12-31T19:52:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
         }
       ]
     },
@@ -1061,6 +1066,11 @@
         {
           "scheduled_at": "2026-12-13T11:08:00+09:00",
           "registered_at": "2026-12-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T11:08:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -1259,6 +1269,11 @@
         {
           "scheduled_at": "2026-12-29T14:42:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -3288,6 +3303,11 @@
         {
           "scheduled_at": "2026-12-27T14:42:00+09:00",
           "registered_at": "2026-12-24",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T11:08:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
@@ -6272,6 +6292,102 @@
         {
           "scheduled_at": "2026-12-30T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9f4ca535c0": {
+      "text": "男って別れたあと『自分をちゃんと愛してくれてた元カノ』を時間差でめちゃくちゃ惜しくなるんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2026-12-31T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_01d0510369": {
+      "text": "男って別れるとき『もう疲れた』とか言うけど、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2026-12-31T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_94f253bf4a": {
+      "text": "男が『復縁ないかも…』って感じるLINEがあるんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2026-12-31T21:47:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_834eeded0b": {
+      "text": "男が元カノを避けてるように見える時に考えてるのって、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5544203722": {
+      "text": "復縁が上手くいく確率って、実は元カノ側の行動に依存するんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-01T21:47:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a2de01fdd5": {
+      "text": "男が復縁を考えるのは、元カノを手放した自分を許せなくなったときだよ。",
+      "structure_label": "命題型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T14:42:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f681a3f8e7": {
+      "text": "男にとって『重いけど一途に愛してくれた元カノ』はガチで特別だし、新しい子と会うたびに比べられてるんだよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T16:33:00+09:00",
+          "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_09bf0f9758": {
+      "text": "『未読スルーされたらもう脈なし』はウソ",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-30",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T19:52:00+09:00",
+          "registered_at": "2026-12-30",
           "views": null
         }
       ]
