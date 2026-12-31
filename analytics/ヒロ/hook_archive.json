@@ -5946,6 +5946,11 @@
           "scheduled_at": "2026-12-20T16:33:00+09:00",
           "registered_at": "2026-12-19",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T16:33:00+09:00",
+          "registered_at": "2026-12-31",
+          "views": null
         }
       ]
     },
@@ -6337,6 +6342,11 @@
           "scheduled_at": "2026-12-29T19:52:00+09:00",
           "registered_at": "2026-12-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T19:52:00+09:00",
+          "registered_at": "2026-12-31",
+          "views": null
         }
       ]
     },
@@ -6353,6 +6363,11 @@
         {
           "scheduled_at": "2026-12-29T21:47:00+09:00",
           "registered_at": "2026-12-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-01T21:47:00+09:00",
+          "registered_at": "2026-12-31",
           "views": null
         }
       ]
@@ -6371,6 +6386,11 @@
           "scheduled_at": "2026-12-30T11:08:00+09:00",
           "registered_at": "2026-12-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T11:08:00+09:00",
+          "registered_at": "2026-12-31",
+          "views": null
         }
       ]
     },
@@ -6387,6 +6407,11 @@
         {
           "scheduled_at": "2026-12-30T19:52:00+09:00",
           "registered_at": "2026-12-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-02T19:52:00+09:00",
+          "registered_at": "2026-12-31",
           "views": null
         }
       ]
@@ -6417,6 +6442,11 @@
           "scheduled_at": "2026-12-31T11:08:00+09:00",
           "registered_at": "2026-12-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T11:08:00+09:00",
+          "registered_at": "2026-12-31",
+          "views": null
         }
       ]
     },
@@ -6433,6 +6463,11 @@
         {
           "scheduled_at": "2026-12-31T14:42:00+09:00",
           "registered_at": "2026-12-28",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T14:42:00+09:00",
+          "registered_at": "2026-12-31",
           "views": null
         }
       ]
@@ -6451,6 +6486,11 @@
           "scheduled_at": "2026-12-31T16:33:00+09:00",
           "registered_at": "2026-12-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T16:33:00+09:00",
+          "registered_at": "2026-12-31",
+          "views": null
         }
       ]
     },
@@ -6468,6 +6508,11 @@
           "scheduled_at": "2026-12-31T19:52:00+09:00",
           "registered_at": "2026-12-28",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T19:52:00+09:00",
+          "registered_at": "2026-12-31",
+          "views": null
         }
       ]
     },
@@ -6479,6 +6524,18 @@
         {
           "scheduled_at": "2026-12-30T21:47:00+09:00",
           "registered_at": "2026-12-28",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e0a74a43ec": {
+      "text": "別れ際に元彼からめちゃくちゃ冷たくされた女性ほど『あんな終わり方だったからもう無理』って決めつけてます。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2026-12-31",
+      "history": [
+        {
+          "scheduled_at": "2027-01-02T21:47:00+09:00",
+          "registered_at": "2026-12-31",
           "views": null
         }
       ]
