@@ -537,6 +537,16 @@
           "scheduled_at": "2027-01-02T11:08:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T11:08:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -825,6 +835,11 @@
         {
           "scheduled_at": "2026-12-31T21:47:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -1214,6 +1229,11 @@
         {
           "scheduled_at": "2026-12-31T16:33:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T16:33:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -2426,6 +2446,11 @@
         {
           "scheduled_at": "2027-01-02T14:42:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T21:47:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -5387,6 +5412,11 @@
           "scheduled_at": "2027-01-01T14:42:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -5590,6 +5620,78 @@
         {
           "scheduled_at": "2027-01-02T19:52:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_caf37d1f32": {
+      "text": "男が会ってる相手は、あなただけじゃありません。",
+      "structure_label": "命題型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-04T19:52:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d2d5ac177e": {
+      "text": "「また会おうね」は、もう会わないと決めた子にも言っていました。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-04T21:47:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_9a8f7b44eb": {
+      "text": "「どこがダメだったの」の答えは、ダメなところはなかった、です。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T11:08:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_8774e43823": {
+      "text": "「いい子だったな」で終わる子が一番多い。嫌われたのと、残らないのは別。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_bb9d315b9e": {
+      "text": "男は、「やり取りが続いてる＝脈あり」とは思っていない。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T16:33:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_3ae246c75b": {
+      "text": "男が会った後に静かに消えるのは、嫌いになった証拠じゃない。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]

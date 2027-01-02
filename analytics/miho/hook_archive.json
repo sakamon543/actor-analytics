@@ -478,6 +478,11 @@
           "scheduled_at": "2027-01-02T14:42:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-05T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -3471,6 +3476,11 @@
           "scheduled_at": "2026-12-29T19:52:00+09:00",
           "registered_at": "2026-12-24",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-06T11:08:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -3815,6 +3825,11 @@
           "scheduled_at": "2027-01-03T19:52:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-06T19:52:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -3905,6 +3920,11 @@
         {
           "scheduled_at": "2026-12-23T11:08:00+09:00",
           "registered_at": "2026-12-18",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-07T11:08:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -4080,6 +4100,11 @@
         {
           "scheduled_at": "2026-12-30T21:47:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-05T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -6438,6 +6463,90 @@
         {
           "scheduled_at": "2027-01-04T16:33:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_deaef96088": {
+      "text": "「未練ない」って言い張る元彼に限って、未練しか残ってないんです。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T16:33:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d8144a0763": {
+      "text": "追いLINEとか深夜に鬼電とかしてた私ですら復縁できたので、どんな状況でも諦めなくていいんです。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T21:47:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_4cedfb65c5": {
+      "text": "よく「復縁なんて過去にしがみついててダセ」とか言われるんだけど、黙れすぎる。",
+      "structure_label": "命題型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-06T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_e1f7f40c6f": {
+      "text": "その逃げの先にあるのは、また湧き上がってくる元カノへの愛なんです。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-06T21:47:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_d6ec44dee8": {
+      "text": "元彼の冷たい態度は、あなたに冷めたサインじゃないんです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-07T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1b8443d568": {
+      "text": "焦りとか危機感を沸き上がらせて来るんですよね。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-07T16:33:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7970c43a5a": {
+      "text": "男は、一度好きだった相手と友達みたいな関係には戻れないんです。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-07T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]

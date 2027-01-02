@@ -273,6 +273,11 @@
           "scheduled_at": "2026-12-30T11:08:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T21:47:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -626,6 +631,11 @@
         {
           "scheduled_at": "2026-12-29T19:52:00+09:00",
           "registered_at": "2026-12-27",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-05T14:42:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -1614,6 +1624,11 @@
           "scheduled_at": "2026-12-31T16:33:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T16:33:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -1883,6 +1898,11 @@
         {
           "scheduled_at": "2027-01-01T14:42:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T21:47:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -2156,6 +2176,11 @@
         {
           "scheduled_at": "2026-12-31T21:47:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -2445,6 +2470,11 @@
           "scheduled_at": "2027-01-01T19:52:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-05T11:08:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -2620,6 +2650,11 @@
           "scheduled_at": "2027-01-02T11:08:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T11:08:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -2741,6 +2776,11 @@
         {
           "scheduled_at": "2027-01-02T19:52:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -4624,6 +4664,11 @@
         {
           "scheduled_at": "2026-12-31T14:42:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T14:42:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -7826,6 +7871,11 @@
           "scheduled_at": "2027-01-02T16:33:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -7885,6 +7935,11 @@
         {
           "scheduled_at": "2026-11-08T14:42:00+09:00",
           "registered_at": "2026-11-04",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-05T16:33:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -8459,6 +8514,18 @@
         {
           "scheduled_at": "2027-01-02T14:42:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_f51b70f9de": {
+      "text": "男が別れた後に連絡してこないとき「もう興味ない」より圧倒的に多いのが『今さら連絡したら都合よすぎる』だよ",
+      "structure_label": "常識否定型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]

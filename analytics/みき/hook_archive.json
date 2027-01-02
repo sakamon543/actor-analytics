@@ -2122,6 +2122,11 @@
           "scheduled_at": "2026-12-31T19:52:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T16:33:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -2303,6 +2308,11 @@
         {
           "scheduled_at": "2026-12-31T21:47:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -2771,6 +2781,11 @@
           "scheduled_at": "2026-12-30T16:33:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -3171,6 +3186,11 @@
           "scheduled_at": "2026-12-09T19:52:00+09:00",
           "registered_at": "2026-12-07",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T11:08:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -3192,6 +3212,11 @@
         {
           "scheduled_at": "2026-11-11T21:47:00+09:00",
           "registered_at": "2026-11-10",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T14:42:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -3554,6 +3579,11 @@
         {
           "scheduled_at": "2026-12-23T14:42:00+09:00",
           "registered_at": "2026-12-21",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T21:47:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -4937,6 +4967,11 @@
           "scheduled_at": "2026-11-13T14:42:00+09:00",
           "registered_at": "2026-11-10",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-05T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -5969,7 +6004,8 @@
         {
           "scheduled_at": "2026-12-27T16:33:00+09:00",
           "registered_at": "2026-12-24",
-          "views": null
+          "views": 2,
+          "posted_at": "2026-12-27T07:37:13.914+00:00"
         }
       ]
     },
@@ -6137,6 +6173,66 @@
         {
           "scheduled_at": "2027-01-02T19:52:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_1cfcbccd1f": {
+      "text": "後輩の敬語は、距離を置かれてるサインじゃないです。",
+      "structure_label": "命題型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-03T21:47:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_2ca1bbd722": {
+      "text": "年下男性が年上に求めてるのは、若く見える努力じゃなくて安心感です。",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-04T19:52:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a3b1aa0405": {
+      "text": "年下の男は、「年上だから恋愛対象じゃない」とは思っていないです。",
+      "structure_label": "命題型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T11:08:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_98ac7a60e6": {
+      "text": "年下の後輩相手こそ自分から誘うべき、って思ってませんか。",
+      "structure_label": "常識否定型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T16:33:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_87b10b8ea6": {
+      "text": "職場恋愛はバレたら終わり、って思って動けないなら、隠して付き合ってる人が83.7%っていう数字を先に見てください。",
+      "structure_label": "反転希望型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]

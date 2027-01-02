@@ -924,6 +924,11 @@
           "scheduled_at": "2026-12-31T19:52:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -1274,6 +1279,11 @@
         {
           "scheduled_at": "2027-01-01T19:52:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T21:47:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -3227,6 +3237,11 @@
           "scheduled_at": "2026-12-28T21:47:00+09:00",
           "registered_at": "2026-12-27",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T21:47:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -3308,6 +3323,11 @@
         {
           "scheduled_at": "2027-01-02T11:08:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        },
+        {
+          "scheduled_at": "2027-01-05T11:08:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
@@ -6017,6 +6037,11 @@
           "scheduled_at": "2026-12-21T16:33:00+09:00",
           "registered_at": "2026-12-18",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-04T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -6365,6 +6390,11 @@
           "scheduled_at": "2027-01-02T14:42:00+09:00",
           "registered_at": "2026-12-30",
           "views": null
+        },
+        {
+          "scheduled_at": "2027-01-03T16:33:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
         }
       ]
     },
@@ -6388,6 +6418,78 @@
         {
           "scheduled_at": "2027-01-02T19:52:00+09:00",
           "registered_at": "2026-12-30",
+          "views": null
+        }
+      ]
+    },
+    "fookid_a0cb20c1b6": {
+      "text": "復縁が上手くいく確率って実は元カノ側の行動に依存するんだよね。",
+      "structure_label": "命題型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-03T19:52:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_5474dde30f": {
+      "text": "男が別れるとき『もう疲れた』とか言うけど、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-04T11:08:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_894289503a": {
+      "text": "男が元カノを避けてるように見えるときに考えてることって、",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-04T19:52:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7ca9e2e0cc": {
+      "text": "男が『復縁ないかも…』って感じちゃうLINE",
+      "structure_label": "命題型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T14:42:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_13d33e131d": {
+      "text": "男って別れたあと『自分をちゃんと愛してくれてた元カノ』を時間差でめちゃくちゃ惜しくなるんだよね",
+      "structure_label": "男性心理暴露型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T16:33:00+09:00",
+          "registered_at": "2027-01-02",
+          "views": null
+        }
+      ]
+    },
+    "fookid_7d9cb8c030": {
+      "text": "男は、『好きだった相手』と簡単に友達みたいな関係には戻れない",
+      "structure_label": "常識否定型",
+      "first_used_at": "2027-01-02",
+      "history": [
+        {
+          "scheduled_at": "2027-01-05T19:52:00+09:00",
+          "registered_at": "2027-01-02",
           "views": null
         }
       ]
